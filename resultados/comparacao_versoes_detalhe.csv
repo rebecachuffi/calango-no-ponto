@@ -1,0 +1,2041 @@
+viagem,dia,versao,a_tempo,min_antes_google,brier,recomendou,sair
+Ceilandia Centro -> Esplanada,2026-11-09,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-09,A,True,34.0,0.11508865841418535,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-09,B,True,34.0,0.11508865841418535,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-09,C,True,34.0,0.11508865841418535,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-09,D,True,34.0,0.11508865841418535,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-09,E,True,34.0,0.11508865841418535,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-10,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-10,A,True,34.0,0.08811475409836066,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-10,B,True,34.0,0.08811475409836066,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-10,C,True,34.0,0.08811475409836066,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-10,D,True,34.0,0.08811475409836066,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-10,E,True,34.0,0.08811475409836066,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-11,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-11,A,True,34.0,0.06962153410240844,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-11,B,True,34.0,0.06962153410240844,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-11,C,True,34.0,0.06962153410240844,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-11,D,True,34.0,0.06962153410240844,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-11,E,True,34.0,0.06962153410240844,True,06:15
+Ceilandia Centro -> Esplanada,2026-11-12,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-12,A,True,31.0,0.08311475409836065,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-12,B,True,31.0,0.08311475409836065,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-12,C,True,31.0,0.08311475409836065,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-12,D,True,31.0,0.08311475409836065,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-12,E,True,31.0,0.08311475409836065,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-16,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-16,A,True,31.0,0.111908955426094,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-16,B,True,31.0,0.111908955426094,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-16,C,True,31.0,0.111908955426094,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-16,D,True,31.0,0.111908955426094,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-16,E,True,31.0,0.111908955426094,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-17,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-17,A,True,31.0,0.08857012750455376,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-17,B,True,31.0,0.08857012750455376,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-17,C,True,31.0,0.08857012750455376,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-17,D,True,31.0,0.08857012750455376,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-17,E,True,31.0,0.08857012750455376,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-18,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-18,A,True,31.0,0.06159666310990396,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-18,B,True,31.0,0.06159666310990396,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-18,C,True,31.0,0.06159666310990396,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-18,D,True,31.0,0.06159666310990396,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-18,E,True,31.0,0.06159666310990396,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-19,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-19,A,True,31.0,0.06013716962194714,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-19,B,True,31.0,0.06013716962194714,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-19,C,True,31.0,0.06013716962194714,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-19,D,True,31.0,0.06013716962194714,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-19,E,True,31.0,0.06013716962194714,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-23,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-23,A,False,31.0,0.10484517304189434,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-23,B,False,31.0,0.10484517304189434,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-23,C,False,31.0,0.10484517304189434,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-23,D,False,31.0,0.10484517304189434,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-23,E,False,31.0,0.10484517304189434,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-24,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-24,A,True,33.0,0.048988217213114756,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-24,B,True,33.0,0.048988217213114756,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-24,C,True,33.0,0.048988217213114756,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-24,D,True,33.0,0.048988217213114756,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-24,E,True,33.0,0.048988217213114756,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-25,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-25,A,True,33.0,0.06460945033751206,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-25,B,True,33.0,0.06460945033751206,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-25,C,True,33.0,0.06460945033751206,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-25,D,True,33.0,0.06460945033751206,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-25,E,True,33.0,0.06460945033751206,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-26,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-26,A,True,33.0,0.2069925116373204,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-26,B,True,33.0,0.2069925116373204,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-26,C,True,33.0,0.2069925116373204,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-26,D,True,33.0,0.2069925116373204,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-26,E,True,33.0,0.2069925116373204,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-27,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-27,A,True,33.0,0.08310249307479224,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-27,B,True,33.0,0.08310249307479224,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-27,C,True,33.0,0.08310249307479224,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-27,D,True,33.0,0.08310249307479224,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-27,E,True,33.0,0.08310249307479224,True,06:16
+Ceilandia Centro -> Esplanada,2026-11-30,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-11-30,A,False,31.0,0.1783606557377049,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-30,B,False,31.0,0.1783606557377049,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-30,C,False,31.0,0.1783606557377049,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-30,D,False,31.0,0.1783606557377049,True,06:18
+Ceilandia Centro -> Esplanada,2026-11-30,E,False,31.0,0.1783606557377049,True,06:18
+Ceilandia Centro -> Esplanada,2026-12-01,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-12-01,A,True,33.0,0.05319504851120775,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-01,B,True,33.0,0.05319504851120775,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-01,C,True,33.0,0.05319504851120775,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-01,D,True,33.0,0.05319504851120775,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-01,E,True,33.0,0.05319504851120775,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-02,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-12-02,A,True,33.0,0.048469042135212026,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-02,B,True,33.0,0.048469042135212026,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-02,C,True,33.0,0.048469042135212026,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-02,D,True,33.0,0.048469042135212026,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-02,E,True,33.0,0.048469042135212026,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-03,Google,False,0.0,,True,
+Ceilandia Centro -> Esplanada,2026-12-03,A,True,33.0,0.11063249558399706,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-03,B,True,33.0,0.11063249558399706,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-03,C,True,33.0,0.11063249558399706,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-03,D,True,33.0,0.11063249558399706,True,06:16
+Ceilandia Centro -> Esplanada,2026-12-03,E,True,33.0,0.11063249558399706,True,06:16
+Taguatinga Centro -> Setor Comercial Sul,2026-11-09,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-09,A,True,33.0,0.06457009033121446,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-09,B,True,33.0,0.06457009033121446,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-09,C,True,43.0,0.08598193375710941,True,06:25
+Taguatinga Centro -> Setor Comercial Sul,2026-11-09,D,True,43.0,0.1010371361659418,True,06:25
+Taguatinga Centro -> Setor Comercial Sul,2026-11-09,E,True,43.0,0.11207761793241888,True,06:25
+Taguatinga Centro -> Setor Comercial Sul,2026-11-10,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-10,A,True,33.0,0.05353483606557377,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-10,B,True,43.0,0.0855532786885246,True,06:25
+Taguatinga Centro -> Setor Comercial Sul,2026-11-10,C,True,43.0,0.08478483606557377,True,06:25
+Taguatinga Centro -> Setor Comercial Sul,2026-11-10,D,True,33.0,0.05353483606557377,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-10,E,True,33.0,0.05225409836065574,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-11,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-11,A,True,33.0,0.042299129730823726,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-11,B,True,33.0,0.042299129730823726,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-11,C,True,43.0,0.16170815624367538,True,06:25
+Taguatinga Centro -> Setor Comercial Sul,2026-11-11,D,True,33.0,0.042299129730823726,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-11,E,True,43.0,0.16777980165958312,True,06:25
+Taguatinga Centro -> Setor Comercial Sul,2026-11-12,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-12,A,True,32.0,0.12278688524590162,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-12,B,False,19.0,0.21245901639344264,True,06:49
+Taguatinga Centro -> Setor Comercial Sul,2026-11-12,C,False,29.0,0.08704918032786886,True,06:39
+Taguatinga Centro -> Setor Comercial Sul,2026-11-12,D,True,32.0,0.12278688524590162,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-12,E,False,29.0,0.11786885245901639,True,06:39
+Taguatinga Centro -> Setor Comercial Sul,2026-11-16,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-16,A,True,32.0,0.0865736350088064,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-16,B,True,32.0,0.0865736350088064,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-16,C,True,35.0,0.15255385449126135,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-16,D,True,32.0,0.0865736350088064,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-16,E,True,32.0,0.12396694214876032,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-17,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-17,A,False,32.0,0.13831967213114754,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-17,B,True,35.0,0.07900728597449909,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-17,C,True,35.0,0.07900728597449909,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-17,D,False,32.0,0.13831967213114754,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-17,E,True,35.0,0.12408925318761385,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-18,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-18,A,True,33.0,0.07372199049374333,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-18,B,True,33.0,0.07372199049374333,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-18,C,True,33.0,0.07575904549422834,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-18,D,True,33.0,0.07372199049374333,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-18,E,True,33.0,0.07420700358909689,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-19,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-19,A,True,33.0,0.04483104717296755,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-19,B,True,33.0,0.04483104717296755,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-19,C,True,35.0,0.05252592840414855,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-19,D,True,33.0,0.04483104717296755,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-19,E,True,33.0,0.04483104717296755,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-23,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-23,A,True,33.0,0.05107468123861567,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-23,B,True,33.0,0.027832422586520945,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-23,C,True,35.0,0.09253187613843353,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-23,D,True,33.0,0.027832422586520945,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-23,E,True,33.0,0.08109289617486339,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-24,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-24,A,True,33.0,0.09202100409836066,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-24,B,True,33.0,0.1248719262295082,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-24,C,True,33.0,0.07594774590163934,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-24,D,True,33.0,0.09202100409836066,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-24,E,True,33.0,0.07313012295081968,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-25,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-25,A,True,33.0,0.044869249532021094,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-25,B,True,33.0,0.027681660899653984,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-25,C,True,35.0,0.0695445005388848,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-25,D,True,33.0,0.03471552555448409,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-25,E,True,33.0,0.05468262521980826,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-26,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-26,A,True,33.0,0.04548674357417527,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-26,B,True,33.0,0.026512851649463667,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-26,C,True,33.0,0.06451123254401943,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-26,D,True,33.0,0.026512851649463667,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-26,E,True,33.0,0.060918842339607364,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-27,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-27,A,True,33.0,0.03909904182371373,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-27,B,True,33.0,0.0358748467372054,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-27,C,True,35.0,0.05799010035874847,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-11-27,D,True,33.0,0.03909904182371373,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-27,E,True,33.0,0.047636347123200584,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-11-30,Google,True,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-11-30,A,True,32.0,0.09102459016393442,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-11-30,B,True,31.0,0.11762295081967214,True,06:37
+Taguatinga Centro -> Setor Comercial Sul,2026-11-30,C,True,31.0,0.09032786885245903,True,06:37
+Taguatinga Centro -> Setor Comercial Sul,2026-11-30,D,True,31.0,0.1031967213114754,True,06:37
+Taguatinga Centro -> Setor Comercial Sul,2026-11-30,E,True,32.0,0.08471311475409837,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-12-01,Google,,0.0,,False,
+Taguatinga Centro -> Setor Comercial Sul,2026-12-01,A,False,32.0,0.18326456265566332,True,06:36
+Taguatinga Centro -> Setor Comercial Sul,2026-12-01,B,False,31.0,0.22456414259692947,True,06:37
+Taguatinga Centro -> Setor Comercial Sul,2026-12-01,C,False,33.0,0.1591018921229694,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-01,D,False,31.0,0.21828184825842897,True,06:37
+Taguatinga Centro -> Setor Comercial Sul,2026-12-01,E,True,35.0,0.15386045128433884,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-12-02,Google,,0.0,,False,
+Taguatinga Centro -> Setor Comercial Sul,2026-12-02,A,True,33.0,0.0507383823330172,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-02,B,True,33.0,0.03322720498577428,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-02,C,True,33.0,0.0665560222192115,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-02,D,True,33.0,0.0507383823330172,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-02,E,True,33.0,0.06736892020051485,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-03,Google,False,0.0,,True,
+Taguatinga Centro -> Setor Comercial Sul,2026-12-03,A,True,33.0,0.07208156434968546,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-03,B,True,33.0,0.07208156434968546,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-03,C,True,35.0,0.10220335306331155,True,06:33
+Taguatinga Centro -> Setor Comercial Sul,2026-12-03,D,True,33.0,0.07208156434968546,True,06:35
+Taguatinga Centro -> Setor Comercial Sul,2026-12-03,E,True,35.0,0.1011806997427872,True,06:33
+Samambaia Sul -> Rodoviaria,2026-11-09,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-09,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-09,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-09,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-09,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-09,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-10,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-10,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-10,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-10,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-10,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-10,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-11,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-11,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-11,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-11,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-11,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-11,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-12,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-12,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-12,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-12,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-12,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-12,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-16,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-16,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-16,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-16,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-16,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-16,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-17,Google,,0.0,,False,
+Samambaia Sul -> Rodoviaria,2026-11-17,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-17,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-17,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-17,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-17,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-18,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-18,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-18,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-18,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-18,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-18,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-19,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-19,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-19,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-19,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-19,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-19,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-23,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-23,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-23,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-23,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-23,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-23,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-24,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-24,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-24,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-24,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-24,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-24,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-25,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-25,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-25,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-25,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-25,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-25,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-26,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-26,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-26,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-26,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-26,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-26,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-27,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-11-27,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-27,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-27,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-27,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-27,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-30,Google,,0.0,,False,
+Samambaia Sul -> Rodoviaria,2026-11-30,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-30,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-30,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-30,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-11-30,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-01,Google,,0.0,,False,
+Samambaia Sul -> Rodoviaria,2026-12-01,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-01,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-01,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-01,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-01,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-02,Google,,0.0,,False,
+Samambaia Sul -> Rodoviaria,2026-12-02,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-02,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-02,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-02,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-02,E,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-03,Google,False,0.0,,True,
+Samambaia Sul -> Rodoviaria,2026-12-03,A,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-03,B,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-03,C,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-03,D,,,,False,
+Samambaia Sul -> Rodoviaria,2026-12-03,E,,,,False,
+Gama -> Esplanada,2026-11-09,Google,False,0.0,,True,
+Gama -> Esplanada,2026-11-09,A,False,10.0,0.14319170291067246,True,06:19
+Gama -> Esplanada,2026-11-09,B,False,10.0,0.14319170291067246,True,06:19
+Gama -> Esplanada,2026-11-09,C,False,10.0,0.14319170291067246,True,06:19
+Gama -> Esplanada,2026-11-09,D,False,10.0,0.14319170291067246,True,06:19
+Gama -> Esplanada,2026-11-09,E,False,10.0,0.14319170291067246,True,06:19
+Gama -> Esplanada,2026-11-10,Google,False,0.0,,True,
+Gama -> Esplanada,2026-11-10,A,True,11.0,0.08913934426229508,True,06:18
+Gama -> Esplanada,2026-11-10,B,True,11.0,0.08913934426229508,True,06:18
+Gama -> Esplanada,2026-11-10,C,True,11.0,0.08913934426229508,True,06:18
+Gama -> Esplanada,2026-11-10,D,True,11.0,0.08913934426229508,True,06:18
+Gama -> Esplanada,2026-11-10,E,True,11.0,0.08913934426229508,True,06:18
+Gama -> Esplanada,2026-11-11,Google,True,0.0,,True,
+Gama -> Esplanada,2026-11-11,A,True,11.0,0.1687917425622344,True,06:18
+Gama -> Esplanada,2026-11-11,B,True,11.0,0.1687917425622344,True,06:18
+Gama -> Esplanada,2026-11-11,C,True,11.0,0.1687917425622344,True,06:18
+Gama -> Esplanada,2026-11-11,D,True,11.0,0.1687917425622344,True,06:18
+Gama -> Esplanada,2026-11-11,E,True,11.0,0.1687917425622344,True,06:18
+Gama -> Esplanada,2026-11-12,Google,True,0.0,,True,
+Gama -> Esplanada,2026-11-12,A,True,10.0,0.031803278688524596,True,06:19
+Gama -> Esplanada,2026-11-12,B,True,10.0,0.031803278688524596,True,06:19
+Gama -> Esplanada,2026-11-12,C,True,10.0,0.031803278688524596,True,06:19
+Gama -> Esplanada,2026-11-12,D,True,10.0,0.031803278688524596,True,06:19
+Gama -> Esplanada,2026-11-12,E,True,10.0,0.031803278688524596,True,06:19
+Gama -> Esplanada,2026-11-16,Google,True,0.0,,True,
+Gama -> Esplanada,2026-11-16,A,True,10.0,0.026283701395474864,True,06:19
+Gama -> Esplanada,2026-11-16,B,True,10.0,0.026283701395474864,True,06:19
+Gama -> Esplanada,2026-11-16,C,True,10.0,0.026283701395474864,True,06:19
+Gama -> Esplanada,2026-11-16,D,True,10.0,0.026283701395474864,True,06:19
+Gama -> Esplanada,2026-11-16,E,True,10.0,0.026283701395474864,True,06:19
+Gama -> Esplanada,2026-11-17,Google,False,0.0,,True,
+Gama -> Esplanada,2026-11-17,A,False,10.0,0.13410746812386157,True,06:19
+Gama -> Esplanada,2026-11-17,B,False,10.0,0.13410746812386157,True,06:19
+Gama -> Esplanada,2026-11-17,C,False,10.0,0.13410746812386157,True,06:19
+Gama -> Esplanada,2026-11-17,D,False,10.0,0.13410746812386157,True,06:19
+Gama -> Esplanada,2026-11-17,E,False,10.0,0.13410746812386157,True,06:19
+Gama -> Esplanada,2026-11-18,Google,True,0.0,,True,
+Gama -> Esplanada,2026-11-18,A,True,11.0,0.028518770006790182,True,06:18
+Gama -> Esplanada,2026-11-18,B,True,11.0,0.028518770006790182,True,06:18
+Gama -> Esplanada,2026-11-18,C,True,11.0,0.028518770006790182,True,06:18
+Gama -> Esplanada,2026-11-18,D,True,11.0,0.028518770006790182,True,06:18
+Gama -> Esplanada,2026-11-18,E,True,11.0,0.028518770006790182,True,06:18
+Gama -> Esplanada,2026-11-19,Google,True,0.0,,True,
+Gama -> Esplanada,2026-11-19,A,True,11.0,0.14168618266978922,True,06:18
+Gama -> Esplanada,2026-11-19,B,True,11.0,0.14168618266978922,True,06:18
+Gama -> Esplanada,2026-11-19,C,True,11.0,0.14168618266978922,True,06:18
+Gama -> Esplanada,2026-11-19,D,True,11.0,0.14168618266978922,True,06:18
+Gama -> Esplanada,2026-11-19,E,True,11.0,0.14168618266978922,True,06:18
+Gama -> Esplanada,2026-11-23,Google,True,0.0,,True,
+Gama -> Esplanada,2026-11-23,A,True,11.0,0.03162112932604737,True,06:18
+Gama -> Esplanada,2026-11-23,B,True,11.0,0.03162112932604737,True,06:18
+Gama -> Esplanada,2026-11-23,C,True,11.0,0.03162112932604737,True,06:18
+Gama -> Esplanada,2026-11-23,D,True,11.0,0.03162112932604737,True,06:18
+Gama -> Esplanada,2026-11-23,E,True,11.0,0.03162112932604737,True,06:18
+Gama -> Esplanada,2026-11-24,Google,False,0.0,,True,
+Gama -> Esplanada,2026-11-24,A,True,11.0,0.12000512295081968,True,06:18
+Gama -> Esplanada,2026-11-24,B,True,11.0,0.12000512295081968,True,06:18
+Gama -> Esplanada,2026-11-24,C,True,11.0,0.12000512295081968,True,06:18
+Gama -> Esplanada,2026-11-24,D,True,11.0,0.12000512295081968,True,06:18
+Gama -> Esplanada,2026-11-24,E,True,11.0,0.12000512295081968,True,06:18
+Gama -> Esplanada,2026-11-25,Google,False,0.0,,True,
+Gama -> Esplanada,2026-11-25,A,True,11.0,0.10630211583186795,True,06:18
+Gama -> Esplanada,2026-11-25,B,True,11.0,0.10630211583186795,True,06:18
+Gama -> Esplanada,2026-11-25,C,True,11.0,0.10630211583186795,True,06:18
+Gama -> Esplanada,2026-11-25,D,True,11.0,0.10630211583186795,True,06:18
+Gama -> Esplanada,2026-11-25,E,True,11.0,0.10630211583186795,True,06:18
+Gama -> Esplanada,2026-11-26,Google,True,0.0,,True,
+Gama -> Esplanada,2026-11-26,A,True,11.0,0.029245092086622147,True,06:18
+Gama -> Esplanada,2026-11-26,B,True,11.0,0.029245092086622147,True,06:18
+Gama -> Esplanada,2026-11-26,C,True,11.0,0.029245092086622147,True,06:18
+Gama -> Esplanada,2026-11-26,D,True,11.0,0.029245092086622147,True,06:18
+Gama -> Esplanada,2026-11-26,E,True,11.0,0.029245092086622147,True,06:18
+Gama -> Esplanada,2026-11-27,Google,False,0.0,,True,
+Gama -> Esplanada,2026-11-27,A,False,11.0,0.12978520503156077,True,06:18
+Gama -> Esplanada,2026-11-27,B,False,11.0,0.12978520503156077,True,06:18
+Gama -> Esplanada,2026-11-27,C,False,11.0,0.12978520503156077,True,06:18
+Gama -> Esplanada,2026-11-27,D,False,11.0,0.12978520503156077,True,06:18
+Gama -> Esplanada,2026-11-27,E,False,11.0,0.12978520503156077,True,06:18
+Gama -> Esplanada,2026-11-30,Google,False,0.0,,True,
+Gama -> Esplanada,2026-11-30,A,True,11.0,0.03516393442622951,True,06:18
+Gama -> Esplanada,2026-11-30,B,True,11.0,0.03516393442622951,True,06:18
+Gama -> Esplanada,2026-11-30,C,True,11.0,0.03516393442622951,True,06:18
+Gama -> Esplanada,2026-11-30,D,True,11.0,0.03516393442622951,True,06:18
+Gama -> Esplanada,2026-11-30,E,True,11.0,0.03516393442622951,True,06:18
+Gama -> Esplanada,2026-12-01,Google,True,0.0,,True,
+Gama -> Esplanada,2026-12-01,A,True,11.0,0.05297200847552135,True,06:18
+Gama -> Esplanada,2026-12-01,B,True,11.0,0.05297200847552135,True,06:18
+Gama -> Esplanada,2026-12-01,C,True,11.0,0.05297200847552135,True,06:18
+Gama -> Esplanada,2026-12-01,D,True,11.0,0.05297200847552135,True,06:18
+Gama -> Esplanada,2026-12-01,E,True,11.0,0.05297200847552135,True,06:18
+Gama -> Esplanada,2026-12-02,Google,False,0.0,,True,
+Gama -> Esplanada,2026-12-02,A,False,11.0,0.5996816149573229,True,06:18
+Gama -> Esplanada,2026-12-02,B,False,11.0,0.5996816149573229,True,06:18
+Gama -> Esplanada,2026-12-02,C,False,11.0,0.5996816149573229,True,06:18
+Gama -> Esplanada,2026-12-02,D,False,11.0,0.5996816149573229,True,06:18
+Gama -> Esplanada,2026-12-02,E,False,11.0,0.5996816149573229,True,06:18
+Gama -> Esplanada,2026-12-03,Google,False,0.0,,True,
+Gama -> Esplanada,2026-12-03,A,False,12.0,0.27927732498682944,True,06:17
+Gama -> Esplanada,2026-12-03,B,False,12.0,0.27927732498682944,True,06:17
+Gama -> Esplanada,2026-12-03,C,False,12.0,0.27927732498682944,True,06:17
+Gama -> Esplanada,2026-12-03,D,False,12.0,0.27927732498682944,True,06:17
+Gama -> Esplanada,2026-12-03,E,False,12.0,0.27927732498682944,True,06:17
+Recanto das Emas -> Rodoviaria,2026-11-09,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-09,A,True,25.0,0.045165607226497144,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-09,B,True,25.0,0.045165607226497144,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-09,C,True,25.0,0.045165607226497144,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-09,D,True,25.0,0.04516560722649715,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-09,E,True,27.0,0.0856473737035798,True,06:24
+Recanto das Emas -> Rodoviaria,2026-11-10,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-10,A,True,25.0,0.034579918032786885,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-10,B,True,25.0,0.034579918032786885,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-10,C,True,25.0,0.034579918032786885,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-10,D,True,25.0,0.03381147540983607,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-10,E,True,25.0,0.03381147540983607,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-11,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-11,A,True,25.0,0.06193078324225866,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-11,B,True,25.0,0.06193078324225866,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-11,C,True,25.0,0.06193078324225866,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-11,D,True,25.0,0.035620319773325235,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-11,E,True,25.0,0.035620319773325235,True,06:26
+Recanto das Emas -> Rodoviaria,2026-11-12,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-12,A,False,11.0,0.2118032786885246,True,06:40
+Recanto das Emas -> Rodoviaria,2026-11-12,B,False,11.0,0.2118032786885246,True,06:40
+Recanto das Emas -> Rodoviaria,2026-11-12,C,False,11.0,0.2118032786885246,True,06:40
+Recanto das Emas -> Rodoviaria,2026-11-12,D,False,11.0,0.2118032786885246,True,06:40
+Recanto das Emas -> Rodoviaria,2026-11-12,E,False,11.0,0.2118032786885246,True,06:40
+Recanto das Emas -> Rodoviaria,2026-11-16,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-16,A,True,16.0,0.03522557918981168,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-16,B,True,16.0,0.03522557918981168,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-16,C,True,16.0,0.03522557918981168,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-16,D,True,16.0,0.03522557918981168,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-16,E,True,16.0,0.03536106218669557,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-17,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-17,A,True,16.0,0.05145719489981784,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-17,B,True,16.0,0.05145719489981784,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-17,C,True,16.0,0.05145719489981784,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-17,D,True,16.0,0.05145719489981784,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-17,E,True,16.0,0.05191256830601092,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-18,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-18,A,True,16.0,0.05519449025123678,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-18,B,True,16.0,0.05519449025123678,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-18,C,True,16.0,0.05519449025123678,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-18,D,True,16.0,0.05519449025123678,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-18,E,True,16.0,0.05519449025123678,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-19,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-19,A,True,16.0,0.031197724991635995,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-19,B,True,16.0,0.031197724991635995,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-19,C,True,16.0,0.031197724991635995,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-19,D,True,16.0,0.031197724991635995,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-19,E,True,16.0,0.031197724991635995,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-23,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-23,A,True,16.0,0.04575591985428052,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-23,B,True,16.0,0.04575591985428052,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-23,C,True,16.0,0.04575591985428052,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-23,D,True,16.0,0.04575591985428052,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-23,E,True,16.0,0.04575591985428052,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-24,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-24,A,True,16.0,0.04431352459016393,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-24,B,True,16.0,0.04431352459016393,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-24,C,True,16.0,0.04431352459016393,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-24,D,True,16.0,0.04431352459016393,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-24,E,True,16.0,0.04431352459016393,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-25,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-25,A,False,16.0,0.08746951046570992,True,06:35
+Recanto das Emas -> Rodoviaria,2026-11-25,B,True,23.0,0.08185376368483747,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-25,C,True,23.0,0.08185376368483747,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-25,D,True,23.0,0.08185376368483747,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-25,E,True,23.0,0.08185376368483747,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-26,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-26,A,True,18.0,0.04887674559805708,True,06:33
+Recanto das Emas -> Rodoviaria,2026-11-26,B,True,23.0,0.051153612629022446,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-26,C,True,23.0,0.05950212507589556,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-26,D,True,23.0,0.051153612629022446,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-26,E,True,23.0,0.05671928759360452,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-27,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-27,A,True,18.0,0.06975160074474364,True,06:33
+Recanto das Emas -> Rodoviaria,2026-11-27,B,True,23.0,0.06739021842786427,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-27,C,True,23.0,0.06739021842786427,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-27,D,True,23.0,0.06661822805503834,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-27,E,True,23.0,0.06661822805503834,True,06:28
+Recanto das Emas -> Rodoviaria,2026-11-30,Google,True,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-11-30,A,True,17.0,0.15147540983606558,True,06:34
+Recanto das Emas -> Rodoviaria,2026-11-30,B,True,18.0,0.1535655737704918,True,06:33
+Recanto das Emas -> Rodoviaria,2026-11-30,C,True,18.0,0.1535655737704918,True,06:33
+Recanto das Emas -> Rodoviaria,2026-11-30,D,True,18.0,0.1535655737704918,True,06:33
+Recanto das Emas -> Rodoviaria,2026-11-30,E,True,18.0,0.1535655737704918,True,06:33
+Recanto das Emas -> Rodoviaria,2026-12-01,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-12-01,A,True,17.0,0.03200624512099922,True,06:34
+Recanto das Emas -> Rodoviaria,2026-12-01,B,True,17.0,0.03390208542433367,True,06:34
+Recanto das Emas -> Rodoviaria,2026-12-01,C,True,17.0,0.03222928515668562,True,06:34
+Recanto das Emas -> Rodoviaria,2026-12-01,D,True,17.0,0.03445968551354968,True,06:34
+Recanto das Emas -> Rodoviaria,2026-12-01,E,True,17.0,0.03252667187093416,True,06:34
+Recanto das Emas -> Rodoviaria,2026-12-02,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-12-02,A,False,17.0,0.5641850697737434,True,06:34
+Recanto das Emas -> Rodoviaria,2026-12-02,B,False,18.0,0.5688931039154587,True,06:33
+Recanto das Emas -> Rodoviaria,2026-12-02,C,False,18.0,0.5688931039154587,True,06:33
+Recanto das Emas -> Rodoviaria,2026-12-02,D,False,18.0,0.5695705188998778,True,06:33
+Recanto das Emas -> Rodoviaria,2026-12-02,E,False,18.0,0.569265682156889,True,06:33
+Recanto das Emas -> Rodoviaria,2026-12-03,Google,False,0.0,,True,
+Recanto das Emas -> Rodoviaria,2026-12-03,A,True,18.0,0.03653661408782423,True,06:33
+Recanto das Emas -> Rodoviaria,2026-12-03,B,True,23.0,0.025876227958721992,True,06:28
+Recanto das Emas -> Rodoviaria,2026-12-03,C,True,23.0,0.025876227958721992,True,06:28
+Recanto das Emas -> Rodoviaria,2026-12-03,D,True,23.0,0.025876227958721992,True,06:28
+Recanto das Emas -> Rodoviaria,2026-12-03,E,True,23.0,0.025876227958721992,True,06:28
+Santa Maria -> Setor Hospitalar Sul,2026-11-09,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-09,A,False,0.0,0.5824690531950486,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-09,B,False,0.0,0.5824690531950486,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-09,C,False,0.0,0.5824690531950486,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-09,D,False,0.0,0.5824690531950486,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-09,E,False,0.0,0.5824690531950486,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-10,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-10,A,False,35.0,0.272797131147541,True,05:31
+Santa Maria -> Setor Hospitalar Sul,2026-11-10,B,False,35.0,0.272797131147541,True,05:31
+Santa Maria -> Setor Hospitalar Sul,2026-11-10,C,False,35.0,0.272797131147541,True,05:31
+Santa Maria -> Setor Hospitalar Sul,2026-11-10,D,False,35.0,0.272797131147541,True,05:31
+Santa Maria -> Setor Hospitalar Sul,2026-11-10,E,False,35.0,0.272797131147541,True,05:31
+Santa Maria -> Setor Hospitalar Sul,2026-11-11,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-11,A,True,41.0,0.006071645415907715,True,05:25
+Santa Maria -> Setor Hospitalar Sul,2026-11-11,B,True,41.0,0.006071645415907715,True,05:25
+Santa Maria -> Setor Hospitalar Sul,2026-11-11,C,True,41.0,0.006071645415907715,True,05:25
+Santa Maria -> Setor Hospitalar Sul,2026-11-11,D,True,41.0,0.006071645415907715,True,05:25
+Santa Maria -> Setor Hospitalar Sul,2026-11-11,E,True,41.0,0.006071645415907715,True,05:25
+Santa Maria -> Setor Hospitalar Sul,2026-11-12,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-12,A,True,0.0,0.029180327868852454,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-12,B,True,0.0,0.029180327868852454,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-12,C,True,0.0,0.029180327868852454,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-12,D,True,0.0,0.029180327868852454,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-12,E,True,0.0,0.029180327868852454,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-16,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-16,A,True,0.0,0.03752879013683783,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-16,B,True,0.0,0.03752879013683783,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-16,C,True,0.0,0.03752879013683783,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-16,D,True,0.0,0.03752879013683783,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-16,E,True,0.0,0.03752879013683783,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-17,Google,True,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-17,A,True,0.0,0.042463570127504555,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-17,B,True,0.0,0.042463570127504555,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-17,C,True,0.0,0.042463570127504555,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-17,D,True,0.0,0.042463570127504555,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-17,E,True,0.0,0.042463570127504555,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-18,Google,True,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-18,A,True,0.0,0.02483267048210301,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-18,B,True,0.0,0.02483267048210301,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-18,C,True,0.0,0.02483267048210301,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-18,D,True,0.0,0.02483267048210301,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-18,E,True,0.0,0.02483267048210301,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-19,Google,True,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-19,A,True,0.0,0.021411843425894944,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-19,B,True,0.0,0.021411843425894944,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-19,C,True,0.0,0.021411843425894944,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-19,D,True,0.0,0.021411843425894944,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-19,E,True,0.0,0.021411843425894944,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-23,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-23,A,True,0.0,0.01865209471766849,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-23,B,True,0.0,0.01865209471766849,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-23,C,True,0.0,0.01865209471766849,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-23,D,True,0.0,0.01865209471766849,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-23,E,True,0.0,0.01865209471766849,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-24,Google,True,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-24,A,True,0.0,0.028688524590163935,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-24,B,True,0.0,0.028688524590163935,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-24,C,True,0.0,0.028688524590163935,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-24,D,True,0.0,0.028688524590163935,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-24,E,True,0.0,0.028688524590163935,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-25,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-25,A,True,0.0,0.02734131260990414,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-25,B,True,0.0,0.02734131260990414,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-25,C,True,0.0,0.02734131260990414,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-25,D,True,0.0,0.02734131260990414,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-25,E,True,0.0,0.02734131260990414,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-26,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-26,A,True,0.0,0.015280307630034407,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-26,B,True,0.0,0.015280307630034407,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-26,C,True,0.0,0.015280307630034407,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-26,D,True,0.0,0.015280307630034407,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-26,E,True,0.0,0.015280307630034407,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-27,Google,True,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-27,A,True,0.0,0.01889105853503474,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-27,B,True,0.0,0.01889105853503474,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-27,C,True,0.0,0.01889105853503474,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-27,D,True,0.0,0.01889105853503474,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-27,E,True,0.0,0.01889105853503474,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-11-30,Google,True,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-11-30,A,True,-1.0,0.031762295081967214,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-11-30,B,True,-1.0,0.031762295081967214,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-11-30,C,True,-1.0,0.031762295081967214,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-11-30,D,True,-1.0,0.031762295081967214,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-11-30,E,True,-1.0,0.031762295081967214,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-01,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-12-01,A,True,-1.0,0.016319095944388688,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-01,B,True,-1.0,0.016319095944388688,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-01,C,True,-1.0,0.016319095944388688,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-01,D,True,-1.0,0.016319095944388688,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-01,E,True,-1.0,0.016319095944388688,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-02,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-12-02,A,False,-1.0,0.5305175450480965,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-02,B,False,-1.0,0.5305175450480965,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-02,C,False,-1.0,0.5305175450480965,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-02,D,False,-1.0,0.5305175450480965,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-02,E,False,-1.0,0.5305175450480965,True,06:07
+Santa Maria -> Setor Hospitalar Sul,2026-12-03,Google,False,0.0,,True,
+Santa Maria -> Setor Hospitalar Sul,2026-12-03,A,False,0.0,0.4990548204158789,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-12-03,B,False,0.0,0.4990548204158789,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-12-03,C,False,0.0,0.4990548204158789,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-12-03,D,False,0.0,0.4990548204158789,True,06:06
+Santa Maria -> Setor Hospitalar Sul,2026-12-03,E,False,0.0,0.4990548204158789,True,06:06
+Sobradinho -> Esplanada,2026-11-09,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-09,A,,,,False,
+Sobradinho -> Esplanada,2026-11-09,B,,,,False,
+Sobradinho -> Esplanada,2026-11-09,C,,,,False,
+Sobradinho -> Esplanada,2026-11-09,D,,,,False,
+Sobradinho -> Esplanada,2026-11-09,E,,,,False,
+Sobradinho -> Esplanada,2026-11-10,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-10,A,,,,False,
+Sobradinho -> Esplanada,2026-11-10,B,,,,False,
+Sobradinho -> Esplanada,2026-11-10,C,,,,False,
+Sobradinho -> Esplanada,2026-11-10,D,,,,False,
+Sobradinho -> Esplanada,2026-11-10,E,,,,False,
+Sobradinho -> Esplanada,2026-11-11,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-11,A,,,,False,
+Sobradinho -> Esplanada,2026-11-11,B,,,,False,
+Sobradinho -> Esplanada,2026-11-11,C,,,,False,
+Sobradinho -> Esplanada,2026-11-11,D,,,,False,
+Sobradinho -> Esplanada,2026-11-11,E,,,,False,
+Sobradinho -> Esplanada,2026-11-12,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-12,A,,,,False,
+Sobradinho -> Esplanada,2026-11-12,B,,,,False,
+Sobradinho -> Esplanada,2026-11-12,C,,,,False,
+Sobradinho -> Esplanada,2026-11-12,D,,,,False,
+Sobradinho -> Esplanada,2026-11-12,E,,,,False,
+Sobradinho -> Esplanada,2026-11-16,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-16,A,True,20.0,0.03508196721311475,True,06:26
+Sobradinho -> Esplanada,2026-11-16,B,True,20.0,0.03508196721311475,True,06:26
+Sobradinho -> Esplanada,2026-11-16,C,True,20.0,0.03508196721311475,True,06:26
+Sobradinho -> Esplanada,2026-11-16,D,True,20.0,0.03508196721311475,True,06:26
+Sobradinho -> Esplanada,2026-11-16,E,True,20.0,0.03508196721311475,True,06:26
+Sobradinho -> Esplanada,2026-11-17,Google,True,0.0,,True,
+Sobradinho -> Esplanada,2026-11-17,A,False,20.0,0.47012599918710196,True,06:26
+Sobradinho -> Esplanada,2026-11-17,B,False,20.0,0.47012599918710196,True,06:26
+Sobradinho -> Esplanada,2026-11-17,C,False,20.0,0.47012599918710196,True,06:26
+Sobradinho -> Esplanada,2026-11-17,D,False,20.0,0.47012599918710196,True,06:26
+Sobradinho -> Esplanada,2026-11-17,E,False,20.0,0.47012599918710196,True,06:26
+Sobradinho -> Esplanada,2026-11-18,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-18,A,,,,False,
+Sobradinho -> Esplanada,2026-11-18,B,,,,False,
+Sobradinho -> Esplanada,2026-11-18,C,,,,False,
+Sobradinho -> Esplanada,2026-11-18,D,,,,False,
+Sobradinho -> Esplanada,2026-11-18,E,,,,False,
+Sobradinho -> Esplanada,2026-11-19,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-19,A,,,,False,
+Sobradinho -> Esplanada,2026-11-19,B,,,,False,
+Sobradinho -> Esplanada,2026-11-19,C,,,,False,
+Sobradinho -> Esplanada,2026-11-19,D,,,,False,
+Sobradinho -> Esplanada,2026-11-19,E,,,,False,
+Sobradinho -> Esplanada,2026-11-23,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-23,A,,,,False,
+Sobradinho -> Esplanada,2026-11-23,B,,,,False,
+Sobradinho -> Esplanada,2026-11-23,C,,,,False,
+Sobradinho -> Esplanada,2026-11-23,D,,,,False,
+Sobradinho -> Esplanada,2026-11-23,E,,,,False,
+Sobradinho -> Esplanada,2026-11-24,Google,True,0.0,,True,
+Sobradinho -> Esplanada,2026-11-24,A,,,,False,
+Sobradinho -> Esplanada,2026-11-24,B,,,,False,
+Sobradinho -> Esplanada,2026-11-24,C,,,,False,
+Sobradinho -> Esplanada,2026-11-24,D,,,,False,
+Sobradinho -> Esplanada,2026-11-24,E,,,,False,
+Sobradinho -> Esplanada,2026-11-25,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-25,A,,,,False,
+Sobradinho -> Esplanada,2026-11-25,B,,,,False,
+Sobradinho -> Esplanada,2026-11-25,C,,,,False,
+Sobradinho -> Esplanada,2026-11-25,D,,,,False,
+Sobradinho -> Esplanada,2026-11-25,E,,,,False,
+Sobradinho -> Esplanada,2026-11-26,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-26,A,,,,False,
+Sobradinho -> Esplanada,2026-11-26,B,,,,False,
+Sobradinho -> Esplanada,2026-11-26,C,,,,False,
+Sobradinho -> Esplanada,2026-11-26,D,,,,False,
+Sobradinho -> Esplanada,2026-11-26,E,,,,False,
+Sobradinho -> Esplanada,2026-11-27,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-27,A,,,,False,
+Sobradinho -> Esplanada,2026-11-27,B,,,,False,
+Sobradinho -> Esplanada,2026-11-27,C,,,,False,
+Sobradinho -> Esplanada,2026-11-27,D,,,,False,
+Sobradinho -> Esplanada,2026-11-27,E,,,,False,
+Sobradinho -> Esplanada,2026-11-30,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-11-30,A,,,,False,
+Sobradinho -> Esplanada,2026-11-30,B,,,,False,
+Sobradinho -> Esplanada,2026-11-30,C,,,,False,
+Sobradinho -> Esplanada,2026-11-30,D,,,,False,
+Sobradinho -> Esplanada,2026-11-30,E,,,,False,
+Sobradinho -> Esplanada,2026-12-01,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-12-01,A,,,,False,
+Sobradinho -> Esplanada,2026-12-01,B,,,,False,
+Sobradinho -> Esplanada,2026-12-01,C,,,,False,
+Sobradinho -> Esplanada,2026-12-01,D,,,,False,
+Sobradinho -> Esplanada,2026-12-01,E,,,,False,
+Sobradinho -> Esplanada,2026-12-02,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-12-02,A,,,,False,
+Sobradinho -> Esplanada,2026-12-02,B,,,,False,
+Sobradinho -> Esplanada,2026-12-02,C,,,,False,
+Sobradinho -> Esplanada,2026-12-02,D,,,,False,
+Sobradinho -> Esplanada,2026-12-02,E,,,,False,
+Sobradinho -> Esplanada,2026-12-03,Google,False,0.0,,True,
+Sobradinho -> Esplanada,2026-12-03,A,,,,False,
+Sobradinho -> Esplanada,2026-12-03,B,,,,False,
+Sobradinho -> Esplanada,2026-12-03,C,,,,False,
+Sobradinho -> Esplanada,2026-12-03,D,,,,False,
+Sobradinho -> Esplanada,2026-12-03,E,,,,False,
+Planaltina -> Rodoviaria,2026-11-09,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-09,A,False,61.0,0.39344262295081966,True,05:32
+Planaltina -> Rodoviaria,2026-11-09,B,False,61.0,0.39344262295081966,True,05:32
+Planaltina -> Rodoviaria,2026-11-09,C,False,61.0,0.39344262295081966,True,05:32
+Planaltina -> Rodoviaria,2026-11-09,D,False,61.0,0.39344262295081966,True,05:32
+Planaltina -> Rodoviaria,2026-11-09,E,False,61.0,0.39344262295081966,True,05:32
+Planaltina -> Rodoviaria,2026-11-10,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-10,A,True,85.0,0.10450819672131148,True,05:08
+Planaltina -> Rodoviaria,2026-11-10,B,True,85.0,0.10450819672131148,True,05:08
+Planaltina -> Rodoviaria,2026-11-10,C,True,85.0,0.10450819672131148,True,05:08
+Planaltina -> Rodoviaria,2026-11-10,D,True,85.0,0.10450819672131148,True,05:08
+Planaltina -> Rodoviaria,2026-11-10,E,True,85.0,0.10450819672131148,True,05:08
+Planaltina -> Rodoviaria,2026-11-11,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-11,A,True,85.0,0.006071645415907715,True,05:08
+Planaltina -> Rodoviaria,2026-11-11,B,True,85.0,0.004857316332726173,True,05:08
+Planaltina -> Rodoviaria,2026-11-11,C,True,85.0,0.004857316332726173,True,05:08
+Planaltina -> Rodoviaria,2026-11-11,D,True,85.0,0.004857316332726173,True,05:08
+Planaltina -> Rodoviaria,2026-11-11,E,True,85.0,0.004857316332726173,True,05:08
+Planaltina -> Rodoviaria,2026-11-12,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-12,A,True,66.0,0.03032786885245902,True,05:27
+Planaltina -> Rodoviaria,2026-11-12,B,True,66.0,0.03032786885245902,True,05:27
+Planaltina -> Rodoviaria,2026-11-12,C,True,66.0,0.03032786885245902,True,05:27
+Planaltina -> Rodoviaria,2026-11-12,D,True,66.0,0.03032786885245902,True,05:27
+Planaltina -> Rodoviaria,2026-11-12,E,True,66.0,0.03032786885245902,True,05:27
+Planaltina -> Rodoviaria,2026-11-16,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-16,A,True,66.0,0.339520390191031,True,05:27
+Planaltina -> Rodoviaria,2026-11-16,B,True,66.0,0.339520390191031,True,05:27
+Planaltina -> Rodoviaria,2026-11-16,C,True,66.0,0.339520390191031,True,05:27
+Planaltina -> Rodoviaria,2026-11-16,D,True,66.0,0.339520390191031,True,05:27
+Planaltina -> Rodoviaria,2026-11-16,E,True,66.0,0.339520390191031,True,05:27
+Planaltina -> Rodoviaria,2026-11-17,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-17,A,False,66.0,0.05578324225865211,True,05:27
+Planaltina -> Rodoviaria,2026-11-17,B,False,66.0,0.05578324225865211,True,05:27
+Planaltina -> Rodoviaria,2026-11-17,C,False,66.0,0.05578324225865211,True,05:27
+Planaltina -> Rodoviaria,2026-11-17,D,False,66.0,0.05578324225865211,True,05:27
+Planaltina -> Rodoviaria,2026-11-17,E,False,66.0,0.05578324225865211,True,05:27
+Planaltina -> Rodoviaria,2026-11-18,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-18,A,True,67.0,0.0475312833446503,True,05:26
+Planaltina -> Rodoviaria,2026-11-18,B,True,67.0,0.0475312833446503,True,05:26
+Planaltina -> Rodoviaria,2026-11-18,C,True,67.0,0.0475312833446503,True,05:26
+Planaltina -> Rodoviaria,2026-11-18,D,True,67.0,0.0475312833446503,True,05:26
+Planaltina -> Rodoviaria,2026-11-18,E,True,67.0,0.0475312833446503,True,05:26
+Planaltina -> Rodoviaria,2026-11-19,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-19,A,True,67.0,0.2962529274004683,True,05:26
+Planaltina -> Rodoviaria,2026-11-19,B,True,67.0,0.2962529274004683,True,05:26
+Planaltina -> Rodoviaria,2026-11-19,C,True,67.0,0.2962529274004683,True,05:26
+Planaltina -> Rodoviaria,2026-11-19,D,True,67.0,0.2962529274004683,True,05:26
+Planaltina -> Rodoviaria,2026-11-19,E,True,67.0,0.2962529274004683,True,05:26
+Planaltina -> Rodoviaria,2026-11-23,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-23,A,True,67.0,0.05260473588342442,True,05:26
+Planaltina -> Rodoviaria,2026-11-23,B,True,67.0,0.05260473588342442,True,05:26
+Planaltina -> Rodoviaria,2026-11-23,C,True,67.0,0.05260473588342442,True,05:26
+Planaltina -> Rodoviaria,2026-11-23,D,True,67.0,0.05260473588342442,True,05:26
+Planaltina -> Rodoviaria,2026-11-23,E,True,67.0,0.05260473588342442,True,05:26
+Planaltina -> Rodoviaria,2026-11-24,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-24,A,False,67.0,0.49090676229508196,True,05:26
+Planaltina -> Rodoviaria,2026-11-24,B,False,67.0,0.49090676229508196,True,05:26
+Planaltina -> Rodoviaria,2026-11-24,C,False,67.0,0.49090676229508196,True,05:26
+Planaltina -> Rodoviaria,2026-11-24,D,False,67.0,0.49090676229508196,True,05:26
+Planaltina -> Rodoviaria,2026-11-24,E,False,67.0,0.49090676229508196,True,05:26
+Planaltina -> Rodoviaria,2026-11-25,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-25,A,True,61.0,0.3842532191275739,True,05:32
+Planaltina -> Rodoviaria,2026-11-25,B,True,61.0,0.43700720403879967,True,05:32
+Planaltina -> Rodoviaria,2026-11-25,C,True,61.0,0.4594701911622893,True,05:32
+Planaltina -> Rodoviaria,2026-11-25,D,True,61.0,0.43700720403879967,True,05:32
+Planaltina -> Rodoviaria,2026-11-25,E,True,61.0,0.43700720403879967,True,05:32
+Planaltina -> Rodoviaria,2026-11-26,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-26,A,True,61.0,0.014875531268973894,True,05:32
+Planaltina -> Rodoviaria,2026-11-26,B,True,61.0,0.007285974499089254,True,05:32
+Planaltina -> Rodoviaria,2026-11-26,C,True,61.0,0.005464480874316941,True,05:32
+Planaltina -> Rodoviaria,2026-11-26,D,True,61.0,0.007285974499089254,True,05:32
+Planaltina -> Rodoviaria,2026-11-26,E,True,61.0,0.007285974499089254,True,05:32
+Planaltina -> Rodoviaria,2026-11-27,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-27,A,True,61.0,0.3498478724853548,True,05:32
+Planaltina -> Rodoviaria,2026-11-27,B,True,61.0,0.3948049589028655,True,05:32
+Planaltina -> Rodoviaria,2026-11-27,C,True,61.0,0.41387766223150635,True,05:32
+Planaltina -> Rodoviaria,2026-11-27,D,True,61.0,0.3948049589028655,True,05:32
+Planaltina -> Rodoviaria,2026-11-27,E,True,61.0,0.41387766223150635,True,05:32
+Planaltina -> Rodoviaria,2026-11-30,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-11-30,A,True,61.0,0.3157377049180329,True,05:32
+Planaltina -> Rodoviaria,2026-11-30,B,True,61.0,0.3157377049180329,True,05:32
+Planaltina -> Rodoviaria,2026-11-30,C,True,61.0,0.3491803278688525,True,05:32
+Planaltina -> Rodoviaria,2026-11-30,D,True,61.0,0.35631147540983604,True,05:32
+Planaltina -> Rodoviaria,2026-11-30,E,True,61.0,0.3735245901639344,True,05:32
+Planaltina -> Rodoviaria,2026-12-01,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-12-01,A,True,61.0,0.28638340582134486,True,05:32
+Planaltina -> Rodoviaria,2026-12-01,B,True,61.0,0.28638340582134486,True,05:32
+Planaltina -> Rodoviaria,2026-12-01,C,True,61.0,0.28638340582134486,True,05:32
+Planaltina -> Rodoviaria,2026-12-01,D,True,61.0,0.28638340582134486,True,05:32
+Planaltina -> Rodoviaria,2026-12-01,E,True,61.0,0.28638340582134486,True,05:32
+Planaltina -> Rodoviaria,2026-12-02,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-12-02,A,True,61.0,0.26094025199837423,True,05:32
+Planaltina -> Rodoviaria,2026-12-02,B,True,61.0,0.26094025199837423,True,05:32
+Planaltina -> Rodoviaria,2026-12-02,C,True,61.0,0.28857878336268794,True,05:32
+Planaltina -> Rodoviaria,2026-12-02,D,True,61.0,0.26094025199837423,True,05:32
+Planaltina -> Rodoviaria,2026-12-02,E,True,61.0,0.28857878336268794,True,05:32
+Planaltina -> Rodoviaria,2026-12-03,Google,,0.0,,False,
+Planaltina -> Rodoviaria,2026-12-03,A,True,61.0,0.23874306610059184,True,05:32
+Planaltina -> Rodoviaria,2026-12-03,B,True,61.0,0.23874306610059184,True,05:32
+Planaltina -> Rodoviaria,2026-12-03,C,True,61.0,0.26403049366264836,True,05:32
+Planaltina -> Rodoviaria,2026-12-03,D,True,61.0,0.23874306610059184,True,05:32
+Planaltina -> Rodoviaria,2026-12-03,E,True,61.0,0.26403049366264836,True,05:32
+Paranoa -> UnB ICC,2026-11-09,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-09,A,True,36.0,0.039143526262964204,True,06:16
+Paranoa -> UnB ICC,2026-11-09,B,True,36.0,0.039143526262964204,True,06:16
+Paranoa -> UnB ICC,2026-11-09,C,True,36.0,0.039143526262964204,True,06:16
+Paranoa -> UnB ICC,2026-11-09,D,True,36.0,0.039143526262964204,True,06:16
+Paranoa -> UnB ICC,2026-11-09,E,True,36.0,0.039143526262964204,True,06:16
+Paranoa -> UnB ICC,2026-11-10,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-10,A,True,36.0,0.013575819672131147,True,06:16
+Paranoa -> UnB ICC,2026-11-10,B,True,36.0,0.013575819672131147,True,06:16
+Paranoa -> UnB ICC,2026-11-10,C,True,36.0,0.013575819672131147,True,06:16
+Paranoa -> UnB ICC,2026-11-10,D,True,36.0,0.013575819672131147,True,06:16
+Paranoa -> UnB ICC,2026-11-10,E,True,36.0,0.013575819672131147,True,06:16
+Paranoa -> UnB ICC,2026-11-11,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-11,A,True,36.0,0.01801254806719288,True,06:16
+Paranoa -> UnB ICC,2026-11-11,B,True,36.0,0.01801254806719288,True,06:16
+Paranoa -> UnB ICC,2026-11-11,C,True,36.0,0.01801254806719288,True,06:16
+Paranoa -> UnB ICC,2026-11-11,D,True,36.0,0.01801254806719288,True,06:16
+Paranoa -> UnB ICC,2026-11-11,E,True,36.0,0.01801254806719288,True,06:16
+Paranoa -> UnB ICC,2026-11-12,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-12,A,False,33.0,0.13311475409836068,True,06:19
+Paranoa -> UnB ICC,2026-11-12,B,False,33.0,0.13311475409836068,True,06:19
+Paranoa -> UnB ICC,2026-11-12,C,False,33.0,0.13311475409836068,True,06:19
+Paranoa -> UnB ICC,2026-11-12,D,False,33.0,0.13311475409836068,True,06:19
+Paranoa -> UnB ICC,2026-11-12,E,False,33.0,0.13311475409836068,True,06:19
+Paranoa -> UnB ICC,2026-11-16,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-16,A,True,35.0,0.014225714672808561,True,06:17
+Paranoa -> UnB ICC,2026-11-16,B,True,35.0,0.014225714672808561,True,06:17
+Paranoa -> UnB ICC,2026-11-16,C,True,35.0,0.014225714672808561,True,06:17
+Paranoa -> UnB ICC,2026-11-16,D,True,35.0,0.014225714672808561,True,06:17
+Paranoa -> UnB ICC,2026-11-16,E,True,35.0,0.014225714672808561,True,06:17
+Paranoa -> UnB ICC,2026-11-17,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-17,A,True,35.0,0.011953551912568305,True,06:17
+Paranoa -> UnB ICC,2026-11-17,B,True,35.0,0.011953551912568305,True,06:17
+Paranoa -> UnB ICC,2026-11-17,C,True,35.0,0.011953551912568305,True,06:17
+Paranoa -> UnB ICC,2026-11-17,D,True,35.0,0.011953551912568305,True,06:17
+Paranoa -> UnB ICC,2026-11-17,E,True,35.0,0.011953551912568305,True,06:17
+Paranoa -> UnB ICC,2026-11-18,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-18,A,True,35.0,0.011446309050344359,True,06:17
+Paranoa -> UnB ICC,2026-11-18,B,True,35.0,0.011446309050344359,True,06:17
+Paranoa -> UnB ICC,2026-11-18,C,True,35.0,0.011446309050344359,True,06:17
+Paranoa -> UnB ICC,2026-11-18,D,True,35.0,0.011446309050344359,True,06:17
+Paranoa -> UnB ICC,2026-11-18,E,True,35.0,0.011446309050344359,True,06:17
+Paranoa -> UnB ICC,2026-11-19,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-19,A,True,35.0,0.009869521579123453,True,06:17
+Paranoa -> UnB ICC,2026-11-19,B,True,35.0,0.009869521579123453,True,06:17
+Paranoa -> UnB ICC,2026-11-19,C,True,35.0,0.009869521579123453,True,06:17
+Paranoa -> UnB ICC,2026-11-19,D,True,35.0,0.009869521579123453,True,06:17
+Paranoa -> UnB ICC,2026-11-19,E,True,35.0,0.009869521579123453,True,06:17
+Paranoa -> UnB ICC,2026-11-23,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-23,A,True,35.0,0.008597449908925319,True,06:17
+Paranoa -> UnB ICC,2026-11-23,B,True,35.0,0.008597449908925319,True,06:17
+Paranoa -> UnB ICC,2026-11-23,C,True,35.0,0.008597449908925319,True,06:17
+Paranoa -> UnB ICC,2026-11-23,D,True,35.0,0.008597449908925319,True,06:17
+Paranoa -> UnB ICC,2026-11-23,E,True,35.0,0.008597449908925319,True,06:17
+Paranoa -> UnB ICC,2026-11-24,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-24,A,True,35.0,0.017802254098360656,True,06:17
+Paranoa -> UnB ICC,2026-11-24,B,True,35.0,0.017802254098360656,True,06:17
+Paranoa -> UnB ICC,2026-11-24,C,True,35.0,0.017802254098360656,True,06:17
+Paranoa -> UnB ICC,2026-11-24,D,True,35.0,0.017802254098360656,True,06:17
+Paranoa -> UnB ICC,2026-11-24,E,True,35.0,0.017802254098360656,True,06:17
+Paranoa -> UnB ICC,2026-11-25,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-25,A,True,35.0,0.009983549832662093,True,06:17
+Paranoa -> UnB ICC,2026-11-25,B,True,35.0,0.009983549832662093,True,06:17
+Paranoa -> UnB ICC,2026-11-25,C,True,35.0,0.009983549832662093,True,06:17
+Paranoa -> UnB ICC,2026-11-25,D,True,35.0,0.009983549832662093,True,06:17
+Paranoa -> UnB ICC,2026-11-25,E,True,35.0,0.009983549832662093,True,06:17
+Paranoa -> UnB ICC,2026-11-26,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-26,A,True,35.0,0.018012548067192876,True,06:17
+Paranoa -> UnB ICC,2026-11-26,B,True,35.0,0.018012548067192876,True,06:17
+Paranoa -> UnB ICC,2026-11-26,C,True,35.0,0.018012548067192876,True,06:17
+Paranoa -> UnB ICC,2026-11-26,D,True,35.0,0.018012548067192876,True,06:17
+Paranoa -> UnB ICC,2026-11-26,E,True,35.0,0.018012548067192876,True,06:17
+Paranoa -> UnB ICC,2026-11-27,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-11-27,A,True,35.0,0.008401071704282276,True,06:17
+Paranoa -> UnB ICC,2026-11-27,B,True,35.0,0.008401071704282276,True,06:17
+Paranoa -> UnB ICC,2026-11-27,C,True,35.0,0.008401071704282276,True,06:17
+Paranoa -> UnB ICC,2026-11-27,D,True,35.0,0.008401071704282276,True,06:17
+Paranoa -> UnB ICC,2026-11-27,E,True,35.0,0.008401071704282276,True,06:17
+Paranoa -> UnB ICC,2026-11-30,Google,True,0.0,,True,
+Paranoa -> UnB ICC,2026-11-30,A,True,35.0,0.42069672131147545,True,06:17
+Paranoa -> UnB ICC,2026-11-30,B,True,35.0,0.42069672131147545,True,06:17
+Paranoa -> UnB ICC,2026-11-30,C,True,35.0,0.42069672131147545,True,06:17
+Paranoa -> UnB ICC,2026-11-30,D,True,35.0,0.42069672131147545,True,06:17
+Paranoa -> UnB ICC,2026-11-30,E,True,35.0,0.42069672131147545,True,06:17
+Paranoa -> UnB ICC,2026-12-01,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-12-01,A,True,35.0,0.010780268391509612,True,06:17
+Paranoa -> UnB ICC,2026-12-01,B,True,35.0,0.010780268391509612,True,06:17
+Paranoa -> UnB ICC,2026-12-01,C,True,35.0,0.010780268391509612,True,06:17
+Paranoa -> UnB ICC,2026-12-01,D,True,35.0,0.010780268391509612,True,06:17
+Paranoa -> UnB ICC,2026-12-01,E,True,35.0,0.010780268391509612,True,06:17
+Paranoa -> UnB ICC,2026-12-02,Google,,0.0,,False,
+Paranoa -> UnB ICC,2026-12-02,A,True,-6.0,0.07498983877523371,True,06:58
+Paranoa -> UnB ICC,2026-12-02,B,True,-6.0,0.07498983877523371,True,06:58
+Paranoa -> UnB ICC,2026-12-02,C,True,-6.0,0.07498983877523371,True,06:58
+Paranoa -> UnB ICC,2026-12-02,D,True,-6.0,0.07498983877523371,True,06:58
+Paranoa -> UnB ICC,2026-12-02,E,True,-6.0,0.07498983877523371,True,06:58
+Paranoa -> UnB ICC,2026-12-03,Google,False,0.0,,True,
+Paranoa -> UnB ICC,2026-12-03,A,True,35.0,0.02025470803414171,True,06:17
+Paranoa -> UnB ICC,2026-12-03,B,True,35.0,0.02025470803414171,True,06:17
+Paranoa -> UnB ICC,2026-12-03,C,True,35.0,0.02025470803414171,True,06:17
+Paranoa -> UnB ICC,2026-12-03,D,True,35.0,0.02025470803414171,True,06:17
+Paranoa -> UnB ICC,2026-12-03,E,True,35.0,0.02025470803414171,True,06:17
+Guara II -> W3 Norte,2026-11-09,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-09,A,True,11.0,0.11642689862830378,True,06:42
+Guara II -> W3 Norte,2026-11-09,B,True,11.0,0.11642689862830378,True,06:42
+Guara II -> W3 Norte,2026-11-09,C,True,11.0,0.11642689862830378,True,06:42
+Guara II -> W3 Norte,2026-11-09,D,True,11.0,0.11642689862830378,True,06:42
+Guara II -> W3 Norte,2026-11-09,E,True,11.0,0.11642689862830378,True,06:42
+Guara II -> W3 Norte,2026-11-10,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-10,A,True,11.0,0.015368852459016393,True,06:42
+Guara II -> W3 Norte,2026-11-10,B,True,11.0,0.015368852459016393,True,06:42
+Guara II -> W3 Norte,2026-11-10,C,True,11.0,0.015368852459016393,True,06:42
+Guara II -> W3 Norte,2026-11-10,D,True,11.0,0.015368852459016393,True,06:42
+Guara II -> W3 Norte,2026-11-10,E,True,11.0,0.015368852459016393,True,06:42
+Guara II -> W3 Norte,2026-11-11,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-11,A,True,11.0,0.012143290831815421,True,06:42
+Guara II -> W3 Norte,2026-11-11,B,True,11.0,0.012143290831815421,True,06:42
+Guara II -> W3 Norte,2026-11-11,C,True,5.0,0.013357619914996968,True,06:48
+Guara II -> W3 Norte,2026-11-11,D,True,11.0,0.017000607164541593,True,06:42
+Guara II -> W3 Norte,2026-11-11,E,True,5.0,0.012143290831815425,True,06:48
+Guara II -> W3 Norte,2026-11-12,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-12,A,True,5.0,0.08852459016393442,True,06:48
+Guara II -> W3 Norte,2026-11-12,B,True,5.0,0.08852459016393442,True,06:48
+Guara II -> W3 Norte,2026-11-12,C,True,5.0,0.08852459016393442,True,06:48
+Guara II -> W3 Norte,2026-11-12,D,True,5.0,0.08852459016393442,True,06:48
+Guara II -> W3 Norte,2026-11-12,E,True,5.0,0.08852459016393442,True,06:48
+Guara II -> W3 Norte,2026-11-16,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-16,A,True,5.0,0.07316081831730117,True,06:48
+Guara II -> W3 Norte,2026-11-16,B,True,5.0,0.07316081831730117,True,06:48
+Guara II -> W3 Norte,2026-11-16,C,True,5.0,0.07234792033599782,True,06:48
+Guara II -> W3 Norte,2026-11-16,D,True,5.0,0.07316081831730117,True,06:48
+Guara II -> W3 Norte,2026-11-16,E,True,5.0,0.07316081831730117,True,06:48
+Guara II -> W3 Norte,2026-11-17,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-17,A,True,5.0,0.012295081967213113,True,06:48
+Guara II -> W3 Norte,2026-11-17,B,True,5.0,0.012295081967213113,True,06:48
+Guara II -> W3 Norte,2026-11-17,C,True,-1.0,0.009562841530054643,True,06:54
+Guara II -> W3 Norte,2026-11-17,D,True,5.0,0.012295081967213113,True,06:48
+Guara II -> W3 Norte,2026-11-17,E,True,-1.0,0.009562841530054643,True,06:54
+Guara II -> W3 Norte,2026-11-18,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-18,A,True,5.0,0.01047628285963721,True,06:48
+Guara II -> W3 Norte,2026-11-18,B,True,5.0,0.01047628285963721,True,06:48
+Guara II -> W3 Norte,2026-11-18,C,True,-1.0,0.00814822000194005,True,06:54
+Guara II -> W3 Norte,2026-11-18,D,True,5.0,0.01047628285963721,True,06:48
+Guara II -> W3 Norte,2026-11-18,E,True,-1.0,0.00814822000194005,True,06:54
+Guara II -> W3 Norte,2026-11-19,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-19,A,True,5.0,0.009033121445299433,True,06:48
+Guara II -> W3 Norte,2026-11-19,B,True,5.0,0.009033121445299433,True,06:48
+Guara II -> W3 Norte,2026-11-19,C,True,-1.0,0.009534961525593844,True,06:54
+Guara II -> W3 Norte,2026-11-19,D,True,5.0,0.009033121445299433,True,06:48
+Guara II -> W3 Norte,2026-11-19,E,True,-1.0,0.009534961525593844,True,06:54
+Guara II -> W3 Norte,2026-11-23,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-23,A,True,5.0,0.06688524590163936,True,06:48
+Guara II -> W3 Norte,2026-11-23,B,True,5.0,0.06688524590163936,True,06:48
+Guara II -> W3 Norte,2026-11-23,C,True,5.0,0.06863387978142078,True,06:48
+Guara II -> W3 Norte,2026-11-23,D,True,5.0,0.06688524590163936,True,06:48
+Guara II -> W3 Norte,2026-11-23,E,True,5.0,0.06863387978142078,True,06:48
+Guara II -> W3 Norte,2026-11-24,Google,True,0.0,,True,
+Guara II -> W3 Norte,2026-11-24,A,True,5.0,0.009605532786885246,True,06:48
+Guara II -> W3 Norte,2026-11-24,B,True,5.0,0.009605532786885246,True,06:48
+Guara II -> W3 Norte,2026-11-24,C,True,5.0,0.009221311475409836,True,06:48
+Guara II -> W3 Norte,2026-11-24,D,True,5.0,0.009605532786885246,True,06:48
+Guara II -> W3 Norte,2026-11-24,E,True,5.0,0.009221311475409836,True,06:48
+Guara II -> W3 Norte,2026-11-25,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-25,A,True,5.0,0.0085087072437461,True,06:48
+Guara II -> W3 Norte,2026-11-25,B,True,5.0,0.0085087072437461,True,06:48
+Guara II -> W3 Norte,2026-11-25,C,True,-1.0,0.01021044869249532,True,06:54
+Guara II -> W3 Norte,2026-11-25,D,True,5.0,0.0085087072437461,True,06:48
+Guara II -> W3 Norte,2026-11-25,E,True,-1.0,0.01021044869249532,True,06:54
+Guara II -> W3 Norte,2026-11-26,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-26,A,True,5.0,0.007589556769884641,True,06:48
+Guara II -> W3 Norte,2026-11-26,B,True,5.0,0.007589556769884641,True,06:48
+Guara II -> W3 Norte,2026-11-26,C,True,5.0,0.007589556769884641,True,06:48
+Guara II -> W3 Norte,2026-11-26,D,True,5.0,0.007589556769884641,True,06:48
+Guara II -> W3 Norte,2026-11-26,E,True,5.0,0.007589556769884641,True,06:48
+Guara II -> W3 Norte,2026-11-27,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-27,A,True,5.0,0.06375732255574224,True,06:48
+Guara II -> W3 Norte,2026-11-27,B,True,5.0,0.06375732255574224,True,06:48
+Guara II -> W3 Norte,2026-11-27,C,True,-1.0,0.06266745379410563,True,06:54
+Guara II -> W3 Norte,2026-11-27,D,True,5.0,0.07356614141047182,True,06:48
+Guara II -> W3 Norte,2026-11-27,E,True,-1.0,0.06266745379410563,True,06:54
+Guara II -> W3 Norte,2026-11-30,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-11-30,A,True,-7.0,0.008360655737704918,True,07:00
+Guara II -> W3 Norte,2026-11-30,B,True,-7.0,0.008360655737704918,True,07:00
+Guara II -> W3 Norte,2026-11-30,C,True,-7.0,0.007377049180327869,True,07:00
+Guara II -> W3 Norte,2026-11-30,D,True,-7.0,0.008360655737704918,True,07:00
+Guara II -> W3 Norte,2026-11-30,E,True,-7.0,0.007377049180327869,True,07:00
+Guara II -> W3 Norte,2026-12-01,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-12-01,A,True,-7.0,0.059105609456897495,True,07:00
+Guara II -> W3 Norte,2026-12-01,B,True,-7.0,0.059105609456897495,True,07:00
+Guara II -> W3 Norte,2026-12-01,C,True,-7.0,0.05821344931415187,True,07:00
+Guara II -> W3 Norte,2026-12-01,D,True,-7.0,0.059105609456897495,True,07:00
+Guara II -> W3 Norte,2026-12-01,E,True,-7.0,0.05821344931415187,True,07:00
+Guara II -> W3 Norte,2026-12-02,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-12-02,A,True,-7.0,0.053854491261346706,True,07:00
+Guara II -> W3 Norte,2026-12-02,B,True,-7.0,0.053854491261346706,True,07:00
+Guara II -> W3 Norte,2026-12-02,C,True,-7.0,0.053041593280043355,True,07:00
+Guara II -> W3 Norte,2026-12-02,D,True,-1.0,0.061577022083728485,True,06:54
+Guara II -> W3 Norte,2026-12-02,E,True,-7.0,0.053041593280043355,True,07:00
+Guara II -> W3 Norte,2026-12-03,Google,False,0.0,,True,
+Guara II -> W3 Norte,2026-12-03,A,True,-7.0,0.04927329635253649,True,07:00
+Guara II -> W3 Norte,2026-12-03,B,True,-7.0,0.04927329635253649,True,07:00
+Guara II -> W3 Norte,2026-12-03,C,True,-7.0,0.04852954848306424,True,07:00
+Guara II -> W3 Norte,2026-12-03,D,True,-1.0,0.05633890111252285,True,06:54
+Guara II -> W3 Norte,2026-12-03,E,True,-7.0,0.04908735938516842,True,07:00
+Sao Sebastiao -> Rodoviaria,2026-11-09,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-09,A,True,20.0,0.02408832385413182,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-09,B,True,20.0,0.02408832385413182,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-09,C,True,20.0,0.02408832385413182,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-09,D,True,20.0,0.02408832385413182,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-09,E,True,20.0,0.02408832385413182,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-10,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-10,A,True,20.0,0.018442622950819672,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-10,B,True,20.0,0.018442622950819672,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-10,C,True,20.0,0.018442622950819672,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-10,D,True,20.0,0.018442622950819672,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-10,E,True,20.0,0.018442622950819672,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-11,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-11,A,True,20.0,0.01639344262295082,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-11,B,True,20.0,0.01639344262295082,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-11,C,True,20.0,0.01639344262295082,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-11,D,True,20.0,0.01639344262295082,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-11,E,True,20.0,0.01639344262295082,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-12,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-12,A,False,12.0,0.20344262295081966,True,06:48
+Sao Sebastiao -> Rodoviaria,2026-11-12,B,False,12.0,0.20344262295081966,True,06:48
+Sao Sebastiao -> Rodoviaria,2026-11-12,C,False,12.0,0.20344262295081966,True,06:48
+Sao Sebastiao -> Rodoviaria,2026-11-12,D,False,12.0,0.20344262295081966,True,06:48
+Sao Sebastiao -> Rodoviaria,2026-11-12,E,False,12.0,0.20344262295081966,True,06:48
+Sao Sebastiao -> Rodoviaria,2026-11-16,Google,True,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-16,A,True,20.0,0.23072754369326648,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-16,B,True,20.0,0.23072754369326648,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-16,C,True,20.0,0.23072754369326648,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-16,D,True,20.0,0.23072754369326648,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-16,E,True,20.0,0.23072754369326648,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-17,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-17,A,True,20.0,0.021744080145719484,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-17,B,True,20.0,0.021744080145719484,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-17,C,True,20.0,0.021744080145719484,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-17,D,True,20.0,0.021744080145719484,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-17,E,True,20.0,0.021744080145719484,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-18,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-18,A,True,20.0,0.01978853429042584,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-18,B,True,20.0,0.01978853429042584,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-18,C,True,20.0,0.01978853429042584,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-18,D,True,20.0,0.01978853429042584,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-18,E,True,20.0,0.01978853429042584,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-19,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-19,A,True,20.0,0.0428236868517899,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-19,B,True,20.0,0.0428236868517899,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-19,C,True,20.0,0.0428236868517899,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-19,D,True,20.0,0.0428236868517899,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-19,E,True,20.0,0.0428236868517899,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-23,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-23,A,True,20.0,0.01763205828779599,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-23,B,True,20.0,0.01763205828779599,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-23,C,True,20.0,0.01763205828779599,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-23,D,True,20.0,0.01763205828779599,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-23,E,True,20.0,0.01763205828779599,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-24,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-24,A,True,20.0,0.021644467213114756,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-24,B,True,20.0,0.021644467213114756,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-24,C,True,20.0,0.021644467213114756,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-24,D,True,20.0,0.021644467213114756,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-24,E,True,20.0,0.021644467213114756,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-25,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-25,A,True,20.0,0.15610641556526178,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-25,B,True,20.0,0.15610641556526178,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-25,C,True,20.0,0.15610641556526178,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-25,D,True,20.0,0.15610641556526178,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-25,E,True,20.0,0.15610641556526178,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-26,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-26,A,True,20.0,0.06638332321392429,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-26,B,True,20.0,0.06638332321392429,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-26,C,True,20.0,0.06638332321392429,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-26,D,True,20.0,0.06638332321392429,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-26,E,True,20.0,0.06638332321392429,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-27,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-27,A,True,20.0,0.04836292629762501,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-27,B,True,20.0,0.04836292629762501,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-27,C,True,20.0,0.04836292629762501,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-27,D,True,20.0,0.04836292629762501,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-27,E,True,20.0,0.04836292629762501,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-30,Google,True,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-11-30,A,True,20.0,0.1469262295081967,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-30,B,True,20.0,0.1469262295081967,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-30,C,True,20.0,0.1469262295081967,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-30,D,True,20.0,0.1469262295081967,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-11-30,E,True,20.0,0.1469262295081967,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-01,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-12-01,A,True,20.0,0.04115088658414186,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-01,B,True,20.0,0.04115088658414186,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-01,C,False,19.0,0.2152336344373815,True,06:41
+Sao Sebastiao -> Rodoviaria,2026-12-01,D,True,20.0,0.04115088658414186,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-01,E,True,20.0,0.04115088658414186,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-02,Google,False,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-12-02,A,False,20.0,0.6619360520254706,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-02,B,False,20.0,0.6619360520254706,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-02,C,False,20.0,0.6619360520254706,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-02,D,False,20.0,0.6619360520254706,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-02,E,False,20.0,0.6619360520254706,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-03,Google,True,0.0,,True,
+Sao Sebastiao -> Rodoviaria,2026-12-03,A,True,20.0,0.10170752115033005,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-03,B,True,20.0,0.10170752115033005,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-03,C,True,20.0,0.10170752115033005,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-03,D,True,20.0,0.10170752115033005,True,06:40
+Sao Sebastiao -> Rodoviaria,2026-12-03,E,True,20.0,0.10170752115033005,True,06:40
+Aguas Claras -> Esplanada,2026-11-09,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-09,A,True,12.0,0.004014720642355304,True,06:47
+Aguas Claras -> Esplanada,2026-11-09,B,True,12.0,0.004014720642355304,True,06:47
+Aguas Claras -> Esplanada,2026-11-09,C,True,12.0,0.004014720642355304,True,06:47
+Aguas Claras -> Esplanada,2026-11-09,D,True,12.0,0.004014720642355304,True,06:47
+Aguas Claras -> Esplanada,2026-11-09,E,True,12.0,0.004014720642355304,True,06:47
+Aguas Claras -> Esplanada,2026-11-10,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-10,A,True,12.0,0.0030737704918032786,True,06:47
+Aguas Claras -> Esplanada,2026-11-10,B,True,12.0,0.0030737704918032786,True,06:47
+Aguas Claras -> Esplanada,2026-11-10,C,True,12.0,0.0030737704918032786,True,06:47
+Aguas Claras -> Esplanada,2026-11-10,D,True,12.0,0.0030737704918032786,True,06:47
+Aguas Claras -> Esplanada,2026-11-10,E,True,12.0,0.0030737704918032786,True,06:47
+Aguas Claras -> Esplanada,2026-11-11,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-11,A,True,12.0,0.07893139040680025,True,06:47
+Aguas Claras -> Esplanada,2026-11-11,B,True,12.0,0.07893139040680025,True,06:47
+Aguas Claras -> Esplanada,2026-11-11,C,True,12.0,0.07893139040680025,True,06:47
+Aguas Claras -> Esplanada,2026-11-11,D,True,12.0,0.07893139040680025,True,06:47
+Aguas Claras -> Esplanada,2026-11-11,E,True,12.0,0.07893139040680025,True,06:47
+Aguas Claras -> Esplanada,2026-11-12,Google,True,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-12,A,True,9.0,0.013770491803278686,True,06:50
+Aguas Claras -> Esplanada,2026-11-12,B,True,12.0,0.0836065573770492,True,06:47
+Aguas Claras -> Esplanada,2026-11-12,C,True,12.0,0.0836065573770492,True,06:47
+Aguas Claras -> Esplanada,2026-11-12,D,True,12.0,0.0836065573770492,True,06:47
+Aguas Claras -> Esplanada,2026-11-12,E,True,12.0,0.0836065573770492,True,06:47
+Aguas Claras -> Esplanada,2026-11-16,Google,True,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-16,A,True,9.0,0.0560899607099309,True,06:50
+Aguas Claras -> Esplanada,2026-11-16,B,True,12.0,0.06909632841078443,True,06:47
+Aguas Claras -> Esplanada,2026-11-16,C,True,12.0,0.06909632841078443,True,06:47
+Aguas Claras -> Esplanada,2026-11-16,D,True,12.0,0.06909632841078443,True,06:47
+Aguas Claras -> Esplanada,2026-11-16,E,True,12.0,0.06909632841078443,True,06:47
+Aguas Claras -> Esplanada,2026-11-17,Google,True,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-17,A,True,9.0,0.07991803278688525,True,06:50
+Aguas Claras -> Esplanada,2026-11-17,B,True,12.0,0.05806010928961748,True,06:47
+Aguas Claras -> Esplanada,2026-11-17,C,True,12.0,0.05806010928961748,True,06:47
+Aguas Claras -> Esplanada,2026-11-17,D,True,12.0,0.05806010928961748,True,06:47
+Aguas Claras -> Esplanada,2026-11-17,E,True,12.0,0.05806010928961748,True,06:47
+Aguas Claras -> Esplanada,2026-11-18,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-18,A,True,9.0,0.015132408575031524,True,06:50
+Aguas Claras -> Esplanada,2026-11-18,B,True,12.0,0.01164031428848579,True,06:47
+Aguas Claras -> Esplanada,2026-11-18,C,True,9.0,0.011058298574061497,True,06:50
+Aguas Claras -> Esplanada,2026-11-18,D,True,12.0,0.01164031428848579,True,06:47
+Aguas Claras -> Esplanada,2026-11-18,E,True,12.0,0.01164031428848579,True,06:47
+Aguas Claras -> Esplanada,2026-11-19,Google,True,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-19,A,True,9.0,0.013047842087654735,True,06:50
+Aguas Claras -> Esplanada,2026-11-19,B,True,9.0,0.013047842087654735,True,06:50
+Aguas Claras -> Esplanada,2026-11-19,C,True,12.0,0.052191368350618945,True,06:47
+Aguas Claras -> Esplanada,2026-11-19,D,True,12.0,0.052191368350618945,True,06:47
+Aguas Claras -> Esplanada,2026-11-19,E,True,12.0,0.052191368350618945,True,06:47
+Aguas Claras -> Esplanada,2026-11-23,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-23,A,True,9.0,0.0703825136612022,True,06:50
+Aguas Claras -> Esplanada,2026-11-23,B,True,9.0,0.0703825136612022,True,06:50
+Aguas Claras -> Esplanada,2026-11-23,C,True,12.0,0.0126775956284153,True,06:47
+Aguas Claras -> Esplanada,2026-11-23,D,True,12.0,0.0126775956284153,True,06:47
+Aguas Claras -> Esplanada,2026-11-23,E,True,12.0,0.0126775956284153,True,06:47
+Aguas Claras -> Esplanada,2026-11-24,Google,True,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-24,A,True,9.0,0.012679303278688525,True,06:50
+Aguas Claras -> Esplanada,2026-11-24,B,True,12.0,0.04802766393442623,True,06:47
+Aguas Claras -> Esplanada,2026-11-24,C,True,12.0,0.04802766393442623,True,06:47
+Aguas Claras -> Esplanada,2026-11-24,D,True,12.0,0.04802766393442623,True,06:47
+Aguas Claras -> Esplanada,2026-11-24,E,True,12.0,0.04802766393442623,True,06:47
+Aguas Claras -> Esplanada,2026-11-25,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-25,A,True,9.0,0.011231493561744856,True,06:50
+Aguas Claras -> Esplanada,2026-11-25,B,True,9.0,0.011231493561744856,True,06:50
+Aguas Claras -> Esplanada,2026-11-25,C,True,9.0,0.011231493561744856,True,06:50
+Aguas Claras -> Esplanada,2026-11-25,D,True,9.0,0.011231493561744856,True,06:50
+Aguas Claras -> Esplanada,2026-11-25,E,True,9.0,0.011231493561744856,True,06:50
+Aguas Claras -> Esplanada,2026-11-26,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-26,A,True,9.0,0.010018214936247724,True,06:50
+Aguas Claras -> Esplanada,2026-11-26,B,True,9.0,0.010018214936247724,True,06:50
+Aguas Claras -> Esplanada,2026-11-26,C,True,9.0,0.007589556769884637,True,06:50
+Aguas Claras -> Esplanada,2026-11-26,D,True,9.0,0.010018214936247724,True,06:50
+Aguas Claras -> Esplanada,2026-11-26,E,True,9.0,0.009714632665452336,True,06:50
+Aguas Claras -> Esplanada,2026-11-27,Google,True,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-27,A,True,9.0,0.06593706007901548,True,06:50
+Aguas Claras -> Esplanada,2026-11-27,B,True,9.0,0.06593706007901548,True,06:50
+Aguas Claras -> Esplanada,2026-11-27,C,True,9.0,0.06620952726942464,True,06:50
+Aguas Claras -> Esplanada,2026-11-27,D,True,9.0,0.06593706007901548,True,06:50
+Aguas Claras -> Esplanada,2026-11-27,E,True,9.0,0.06620952726942464,True,06:50
+Aguas Claras -> Esplanada,2026-11-30,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-11-30,A,True,9.0,0.010327868852459019,True,06:50
+Aguas Claras -> Esplanada,2026-11-30,B,True,9.0,0.010327868852459019,True,06:50
+Aguas Claras -> Esplanada,2026-11-30,C,True,9.0,0.007868852459016392,True,06:50
+Aguas Claras -> Esplanada,2026-11-30,D,True,9.0,0.010327868852459019,True,06:50
+Aguas Claras -> Esplanada,2026-11-30,E,True,9.0,0.007868852459016392,True,06:50
+Aguas Claras -> Esplanada,2026-12-01,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-12-01,A,True,9.0,0.06088992974238874,True,06:50
+Aguas Claras -> Esplanada,2026-12-01,B,True,9.0,0.06088992974238874,True,06:50
+Aguas Claras -> Esplanada,2026-12-01,C,True,9.0,0.06802721088435373,True,06:50
+Aguas Claras -> Esplanada,2026-12-01,D,True,9.0,0.06088992974238874,True,06:50
+Aguas Claras -> Esplanada,2026-12-01,E,True,9.0,0.06802721088435373,True,06:50
+Aguas Claras -> Esplanada,2026-12-02,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-12-02,A,False,9.0,0.5547351307410919,True,06:50
+Aguas Claras -> Esplanada,2026-12-02,B,False,9.0,0.538680395610351,True,06:50
+Aguas Claras -> Esplanada,2026-12-02,C,False,9.0,0.5547351307410919,True,06:50
+Aguas Claras -> Esplanada,2026-12-02,D,False,9.0,0.5547351307410919,True,06:50
+Aguas Claras -> Esplanada,2026-12-02,E,False,9.0,0.5547351307410919,True,06:50
+Aguas Claras -> Esplanada,2026-12-03,Google,False,0.0,,True,
+Aguas Claras -> Esplanada,2026-12-03,A,True,9.0,0.05209334035761876,True,06:50
+Aguas Claras -> Esplanada,2026-12-03,B,True,9.0,0.05209334035761876,True,06:50
+Aguas Claras -> Esplanada,2026-12-03,C,True,12.0,0.07319718615389384,True,06:47
+Aguas Claras -> Esplanada,2026-12-03,D,True,9.0,0.05209334035761876,True,06:50
+Aguas Claras -> Esplanada,2026-12-03,E,True,12.0,0.07319718615389384,True,06:47
+Asa Norte 412 -> Taguatinga Centro,2026-11-09,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-09,A,True,24.0,0.2505854800936768,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-09,B,True,24.0,0.2505854800936768,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-09,C,True,24.0,0.2505854800936768,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-09,D,True,24.0,0.2505854800936768,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-09,E,True,24.0,0.2505854800936768,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-10,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-10,A,True,24.0,0.019723360655737706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-10,B,True,24.0,0.019723360655737706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-10,C,True,24.0,0.019723360655737706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-10,D,True,24.0,0.019723360655737706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-10,E,True,24.0,0.019723360655737706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-11,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-11,A,True,24.0,0.2760574782432706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-11,B,True,24.0,0.2760574782432706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-11,C,True,24.0,0.2760574782432706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-11,D,True,24.0,0.2760574782432706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-11,E,True,24.0,0.2760574782432706,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-12,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-12,A,True,22.0,0.02032786885245902,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-12,B,True,22.0,0.02032786885245902,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-12,C,True,22.0,0.02032786885245902,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-12,D,True,22.0,0.06508196721311475,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-12,E,True,22.0,0.060491803278688513,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-16,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-16,A,True,22.0,0.015309578647879693,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-16,B,True,22.0,0.015309578647879693,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-16,C,True,22.0,0.015309578647879693,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-16,D,True,22.0,0.04931581086573635,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-16,E,True,22.0,0.04931581086573635,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-17,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-17,A,False,22.0,0.24783697632058288,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-17,B,False,22.0,0.24783697632058288,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-17,C,False,22.0,0.24783697632058288,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-17,D,False,22.0,0.24908925318761385,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-17,E,False,22.0,0.24908925318761385,True,06:12
+Asa Norte 412 -> Taguatinga Centro,2026-11-18,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-18,A,True,24.0,0.2212629741003007,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-18,B,True,24.0,0.2212629741003007,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-18,C,True,24.0,0.2212629741003007,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-18,D,True,24.0,0.1842079736152876,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-18,E,True,24.0,0.22145697933844213,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-19,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-19,A,False,24.0,0.27040816326530615,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-19,B,False,24.0,0.27040816326530615,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-19,C,False,24.0,0.27040816326530615,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-19,D,False,24.0,0.2829541652726664,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-19,E,False,24.0,0.2706590833054533,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-23,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-23,A,True,36.0,0.15409836065573776,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-23,B,True,36.0,0.15409836065573776,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-23,C,True,36.0,0.15409836065573776,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-23,D,True,36.0,0.12998178506375233,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-23,E,True,36.0,0.15409836065573776,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-24,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-24,A,True,36.0,0.024782274590163935,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-24,B,True,36.0,0.024782274590163935,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-24,C,True,36.0,0.024782274590163935,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-24,D,True,36.0,0.03227459016393443,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-24,E,True,36.0,0.027663934426229508,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-25,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-25,A,True,36.0,0.02677406546032106,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-25,B,True,36.0,0.02677406546032106,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-25,C,True,36.0,0.02677406546032106,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-25,D,True,36.0,0.03148221680186057,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-25,E,True,36.0,0.02677406546032106,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-26,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-26,A,True,36.0,0.04209674155029348,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-26,B,True,36.0,0.04265330904675168,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-26,C,True,36.0,0.04209674155029348,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-26,D,True,36.0,0.04265330904675168,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-26,E,True,36.0,0.04346286176887271,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-27,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-27,A,True,36.0,0.03778211707006949,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-27,B,True,36.0,0.03778211707006949,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-27,C,True,36.0,0.03778211707006949,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-27,D,True,36.0,0.043776395259070885,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-27,E,True,36.0,0.03778211707006949,True,05:58
+Asa Norte 412 -> Taguatinga Centro,2026-11-30,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-11-30,A,True,24.0,0.04610655737704919,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-30,B,True,24.0,0.04610655737704919,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-30,C,True,24.0,0.04610655737704919,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-30,D,True,24.0,0.05999999999999999,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-11-30,E,True,24.0,0.0469672131147541,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-01,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-12-01,A,True,24.0,0.1487677038028326,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-01,B,True,24.0,0.1487677038028326,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-01,C,True,24.0,0.1487677038028326,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-01,D,True,24.0,0.1207761793241887,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-01,E,True,24.0,0.1455336232853797,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-02,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-12-02,A,True,24.0,0.20857607370275028,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-02,B,True,24.0,0.20857607370275028,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-02,C,True,24.0,0.20857607370275028,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-02,D,True,24.0,0.174129521745021,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-02,E,True,24.0,0.19570518899878067,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-03,Google,False,0.0,,True,
+Asa Norte 412 -> Taguatinga Centro,2026-12-03,A,True,24.0,0.10173851064489138,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-03,B,True,24.0,0.10173851064489138,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-03,C,True,24.0,0.10173851064489138,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-03,D,True,24.0,0.09361926306981934,True,06:10
+Asa Norte 412 -> Taguatinga Centro,2026-12-03,E,True,24.0,0.10238929003067959,True,06:10
+Ceilandia Centro -> UnB ICC,2026-11-09,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-09,A,True,18.0,0.05821344931415189,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-09,B,True,18.0,0.05821344931415189,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-09,C,True,18.0,0.05821344931415189,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-09,D,True,18.0,0.05821344931415189,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-09,E,True,18.0,0.05821344931415189,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-10,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-10,A,False,18.0,0.11834016393442623,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-10,B,False,18.0,0.11834016393442623,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-10,C,False,18.0,0.11834016393442623,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-10,D,False,18.0,0.11834016393442623,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-10,E,False,18.0,0.11834016393442623,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-11,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-11,A,True,24.0,0.01700060716454159,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-11,B,True,24.0,0.01700060716454159,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-11,C,True,24.0,0.01700060716454159,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-11,D,True,24.0,0.01700060716454159,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-11,E,True,24.0,0.01700060716454159,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-12,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-12,A,True,18.0,0.07278688524590164,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-12,B,True,18.0,0.07278688524590164,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-12,C,True,18.0,0.07278688524590164,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-12,D,True,18.0,0.07278688524590164,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-12,E,True,18.0,0.07278688524590164,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-16,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-16,A,True,18.0,0.060154450616447634,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-16,B,True,18.0,0.060154450616447634,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-16,C,True,18.0,0.060154450616447634,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-16,D,True,18.0,0.060154450616447634,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-16,E,True,18.0,0.060154450616447634,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-17,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-17,A,False,18.0,0.14890710382513658,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-17,B,False,18.0,0.14890710382513658,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-17,C,False,18.0,0.14890710382513658,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-17,D,False,18.0,0.14890710382513658,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-17,E,False,18.0,0.14890710382513658,True,06:29
+Ceilandia Centro -> UnB ICC,2026-11-18,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-18,A,True,24.0,0.02095256571927442,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-18,B,True,24.0,0.02095256571927442,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-18,C,True,24.0,0.02095256571927442,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-18,D,True,24.0,0.02095256571927442,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-18,E,True,24.0,0.02095256571927442,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-19,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-19,A,True,24.0,0.018066242890598862,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-19,B,True,24.0,0.018066242890598862,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-19,C,True,24.0,0.018066242890598862,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-19,D,True,24.0,0.018066242890598862,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-19,E,True,24.0,0.018066242890598862,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-23,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-23,A,True,24.0,0.0616393442622951,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-23,B,True,24.0,0.0616393442622951,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-23,C,True,24.0,0.0616393442622951,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-23,D,True,24.0,0.0616393442622951,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-23,E,True,24.0,0.0616393442622951,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-24,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-24,A,True,24.0,0.017289959016393443,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-24,B,True,24.0,0.017289959016393443,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-24,C,True,24.0,0.017289959016393443,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-24,D,True,24.0,0.017289959016393443,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-24,E,True,24.0,0.017289959016393443,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-25,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-25,A,True,24.0,0.05581711951897441,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-25,B,True,24.0,0.05581711951897441,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-25,C,True,24.0,0.05581711951897441,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-25,D,True,24.0,0.05581711951897441,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-25,E,True,24.0,0.05581711951897441,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-26,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-26,A,True,24.0,0.09350333940497874,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-26,B,True,24.0,0.09350333940497874,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-26,C,True,24.0,0.09350333940497874,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-26,D,True,24.0,0.09350333940497874,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-26,E,True,24.0,0.09350333940497874,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-27,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-27,A,True,24.0,0.01662049861495845,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-27,B,True,24.0,0.01662049861495845,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-27,C,True,24.0,0.01662049861495845,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-27,D,True,24.0,0.01662049861495845,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-27,E,True,24.0,0.01662049861495845,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-30,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-11-30,A,True,24.0,0.014999999999999998,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-30,B,True,24.0,0.014999999999999998,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-30,C,True,24.0,0.014999999999999998,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-30,D,True,24.0,0.014999999999999998,True,06:23
+Ceilandia Centro -> UnB ICC,2026-11-30,E,True,24.0,0.014999999999999998,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-01,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-12-01,A,True,24.0,0.055760008921601434,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-01,B,True,24.0,0.055760008921601434,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-01,C,True,24.0,0.055760008921601434,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-01,D,True,24.0,0.055760008921601434,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-01,E,True,24.0,0.055760008921601434,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-02,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-12-02,A,True,24.0,0.0776317572144696,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-02,B,True,24.0,0.0776317572144696,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-02,C,True,24.0,0.0776317572144696,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-02,D,True,24.0,0.0776317572144696,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-02,E,True,24.0,0.0776317572144696,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-03,Google,,0.0,,False,
+Ceilandia Centro -> UnB ICC,2026-12-03,A,True,24.0,0.07102792153459977,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-03,B,True,24.0,0.07102792153459977,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-03,C,True,24.0,0.07102792153459977,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-03,D,True,24.0,0.07102792153459977,True,06:23
+Ceilandia Centro -> UnB ICC,2026-12-03,E,True,24.0,0.07102792153459977,True,06:23
+UnB ICC -> Ceilandia Centro,2026-11-09,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-09,A,True,47.0,0.10705921712947475,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-09,B,True,47.0,0.12612914018066243,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-09,C,True,47.0,0.12612914018066243,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-09,D,True,60.0,0.1090665774506524,True,16:14
+UnB ICC -> Ceilandia Centro,2026-11-09,E,True,60.0,0.1090665774506524,True,16:14
+UnB ICC -> Ceilandia Centro,2026-11-10,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-10,A,True,47.0,0.13934426229508196,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-10,B,True,47.0,0.09272540983606557,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-10,C,True,47.0,0.09272540983606557,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-10,D,True,47.0,0.07684426229508197,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-10,E,True,47.0,0.07684426229508197,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-11,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-11,A,True,47.0,0.1611009917020846,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-11,B,True,47.0,0.11313499291641367,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-11,C,True,47.0,0.11313499291641367,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-11,D,True,47.0,0.11313499291641367,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-11,E,True,47.0,0.11313499291641367,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-12,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-12,A,False,43.0,0.14147540983606557,True,16:31
+UnB ICC -> Ceilandia Centro,2026-11-12,B,False,40.0,0.15475409836065576,True,16:34
+UnB ICC -> Ceilandia Centro,2026-11-12,C,False,40.0,0.15475409836065576,True,16:34
+UnB ICC -> Ceilandia Centro,2026-11-12,D,False,40.0,0.1498360655737705,True,16:34
+UnB ICC -> Ceilandia Centro,2026-11-12,E,False,40.0,0.1498360655737705,True,16:34
+UnB ICC -> Ceilandia Centro,2026-11-16,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-16,A,True,47.0,0.11868310527028858,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-16,B,True,47.0,0.14361197669692455,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-16,C,True,47.0,0.14361197669692455,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-16,D,True,47.0,0.14930226256604798,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-16,E,True,47.0,0.14930226256604798,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-17,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-17,A,True,47.0,0.1407103825136612,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-17,B,True,47.0,0.09266848816029145,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-17,C,True,47.0,0.09266848816029145,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-17,D,True,47.0,0.08652094717668488,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-17,E,True,47.0,0.08652094717668488,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-18,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-18,A,True,47.0,0.07449801144630905,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-18,B,True,47.0,0.1046658259773014,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-18,C,True,47.0,0.1046658259773014,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-18,D,True,47.0,0.10398680764380638,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-18,E,True,47.0,0.10398680764380638,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-19,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-19,A,False,47.0,0.28437604550016726,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-19,B,False,47.0,0.30804616928738704,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-19,C,False,47.0,0.30804616928738704,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-19,D,False,47.0,0.3169120107059216,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-19,E,False,47.0,0.3169120107059216,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-23,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-23,A,True,47.0,0.06411657559198543,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-23,B,True,47.0,0.08692167577413477,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-23,C,True,47.0,0.08692167577413477,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-23,D,True,47.0,0.08437158469945355,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-23,E,True,47.0,0.08437158469945355,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-24,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-24,A,True,47.0,0.050204918032786885,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-24,B,True,47.0,0.04719518442622951,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-24,C,True,47.0,0.04719518442622951,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-24,D,True,60.0,0.1290983606557377,True,16:14
+UnB ICC -> Ceilandia Centro,2026-11-24,E,True,60.0,0.1290983606557377,True,16:14
+UnB ICC -> Ceilandia Centro,2026-11-25,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-25,A,True,47.0,0.15054739349934768,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-25,B,True,47.0,0.10465709909807704,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-25,C,True,47.0,0.10465709909807704,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-25,D,True,47.0,0.09620511656928923,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-25,E,True,47.0,0.09620511656928923,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-26,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-26,A,True,47.0,0.17800040477636106,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-26,B,True,47.0,0.12795992714025503,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-26,C,True,47.0,0.12795992714025503,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-26,D,True,47.0,0.14511232544019428,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-26,E,True,47.0,0.14511232544019428,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-27,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-27,A,True,47.0,0.12093002134326325,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-27,B,True,47.0,0.09854230053131101,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-27,C,True,47.0,0.09854230053131101,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-27,D,True,60.0,0.13659688479178966,True,16:14
+UnB ICC -> Ceilandia Centro,2026-11-27,E,True,60.0,0.13659688479178966,True,16:14
+UnB ICC -> Ceilandia Centro,2026-11-30,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-11-30,A,True,47.0,0.23045081967213116,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-30,B,True,47.0,0.18622950819672132,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-30,C,True,47.0,0.18622950819672132,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-30,D,True,47.0,0.17692622950819673,True,16:27
+UnB ICC -> Ceilandia Centro,2026-11-30,E,True,47.0,0.17692622950819673,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-01,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-12-01,A,True,47.0,0.10676183041522623,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-01,B,True,47.0,0.14003196907178167,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-01,C,True,47.0,0.14003196907178167,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-01,D,True,47.0,0.14750381026727633,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-01,E,True,47.0,0.14750381026727633,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-02,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-12-02,A,False,47.0,0.29101747730659805,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-02,B,False,47.0,0.33593009077360797,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-02,C,False,47.0,0.33593009077360797,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-02,D,False,47.0,0.33593009077360797,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-02,E,False,47.0,0.33593009077360797,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-03,Google,,0.0,,False,
+UnB ICC -> Ceilandia Centro,2026-12-03,A,True,47.0,0.0959124856673588,True,16:27
+UnB ICC -> Ceilandia Centro,2026-12-03,B,False,60.0,0.21980595516895282,True,16:14
+UnB ICC -> Ceilandia Centro,2026-12-03,C,False,60.0,0.21980595516895282,True,16:14
+UnB ICC -> Ceilandia Centro,2026-12-03,D,False,60.0,0.21980595516895282,True,16:14
+UnB ICC -> Ceilandia Centro,2026-12-03,E,False,60.0,0.21980595516895282,True,16:14
+Esplanada -> Gama,2026-11-09,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-09,A,True,27.0,0.25393108062897296,True,16:33
+Esplanada -> Gama,2026-11-09,B,True,27.0,0.25393108062897296,True,16:33
+Esplanada -> Gama,2026-11-09,C,True,27.0,0.27400468384074944,True,16:33
+Esplanada -> Gama,2026-11-09,D,True,27.0,0.25393108062897296,True,16:33
+Esplanada -> Gama,2026-11-09,E,True,27.0,0.27400468384074944,True,16:33
+Esplanada -> Gama,2026-11-10,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-10,A,True,27.0,0.14523565573770492,True,16:33
+Esplanada -> Gama,2026-11-10,B,True,27.0,0.14523565573770492,True,16:33
+Esplanada -> Gama,2026-11-10,C,True,27.0,0.16726434426229508,True,16:33
+Esplanada -> Gama,2026-11-10,D,True,27.0,0.14523565573770492,True,16:33
+Esplanada -> Gama,2026-11-10,E,True,27.0,0.16726434426229508,True,16:33
+Esplanada -> Gama,2026-11-11,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-11,A,True,27.0,0.16939890710382516,True,16:33
+Esplanada -> Gama,2026-11-11,B,True,27.0,0.16939890710382516,True,16:33
+Esplanada -> Gama,2026-11-11,C,True,27.0,0.19186399514268368,True,16:33
+Esplanada -> Gama,2026-11-11,D,True,27.0,0.16939890710382516,True,16:33
+Esplanada -> Gama,2026-11-11,E,True,27.0,0.19186399514268368,True,16:33
+Esplanada -> Gama,2026-11-12,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-12,A,False,11.0,0.06557377049180328,True,16:49
+Esplanada -> Gama,2026-11-12,B,False,11.0,0.06557377049180328,True,16:49
+Esplanada -> Gama,2026-11-12,C,False,11.0,0.06557377049180328,True,16:49
+Esplanada -> Gama,2026-11-12,D,False,11.0,0.06557377049180328,True,16:49
+Esplanada -> Gama,2026-11-12,E,False,11.0,0.06557377049180328,True,16:49
+Esplanada -> Gama,2026-11-16,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-16,A,True,14.0,0.02181276249830646,True,16:46
+Esplanada -> Gama,2026-11-16,B,True,14.0,0.02181276249830646,True,16:46
+Esplanada -> Gama,2026-11-16,C,True,14.0,0.02181276249830646,True,16:46
+Esplanada -> Gama,2026-11-16,D,True,14.0,0.02181276249830646,True,16:46
+Esplanada -> Gama,2026-11-16,E,True,14.0,0.02181276249830646,True,16:46
+Esplanada -> Gama,2026-11-17,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-17,A,False,14.0,0.46641621129326044,True,16:46
+Esplanada -> Gama,2026-11-17,B,False,14.0,0.46641621129326044,True,16:46
+Esplanada -> Gama,2026-11-17,C,False,14.0,0.46641621129326044,True,16:46
+Esplanada -> Gama,2026-11-17,D,False,14.0,0.46641621129326044,True,16:46
+Esplanada -> Gama,2026-11-17,E,False,14.0,0.46641621129326044,True,16:46
+Esplanada -> Gama,2026-11-18,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-18,A,True,23.0,0.11698515859928217,True,16:37
+Esplanada -> Gama,2026-11-18,B,True,14.0,0.025802696672810158,True,16:46
+Esplanada -> Gama,2026-11-18,C,True,14.0,0.025802696672810158,True,16:46
+Esplanada -> Gama,2026-11-18,D,True,23.0,0.11698515859928217,True,16:37
+Esplanada -> Gama,2026-11-18,E,True,14.0,0.02483267048210301,True,16:46
+Esplanada -> Gama,2026-11-19,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-19,A,True,23.0,0.06808297089327534,True,16:37
+Esplanada -> Gama,2026-11-19,B,True,23.0,0.06808297089327534,True,16:37
+Esplanada -> Gama,2026-11-19,C,True,14.0,0.021997323519571767,True,16:46
+Esplanada -> Gama,2026-11-19,D,True,23.0,0.06808297089327534,True,16:37
+Esplanada -> Gama,2026-11-19,E,True,14.0,0.028186684509869525,True,16:46
+Esplanada -> Gama,2026-11-23,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-23,A,True,23.0,0.1303460837887067,True,16:37
+Esplanada -> Gama,2026-11-23,B,True,23.0,0.1303460837887067,True,16:37
+Esplanada -> Gama,2026-11-23,C,True,14.0,0.0351183970856102,True,16:46
+Esplanada -> Gama,2026-11-23,D,True,23.0,0.1303460837887067,True,16:37
+Esplanada -> Gama,2026-11-23,E,True,14.0,0.03672131147540983,True,16:46
+Esplanada -> Gama,2026-11-24,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-24,A,True,23.0,0.11456198770491803,True,16:37
+Esplanada -> Gama,2026-11-24,B,True,23.0,0.11456198770491803,True,16:37
+Esplanada -> Gama,2026-11-24,C,True,14.0,0.027151639344262294,True,16:46
+Esplanada -> Gama,2026-11-24,D,True,23.0,0.11456198770491803,True,16:37
+Esplanada -> Gama,2026-11-24,E,True,14.0,0.028624487704918034,True,16:46
+Esplanada -> Gama,2026-11-25,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-25,A,True,23.0,0.11883827783765387,True,16:37
+Esplanada -> Gama,2026-11-25,B,True,23.0,0.11883827783765387,True,16:37
+Esplanada -> Gama,2026-11-25,C,True,14.0,0.016109819048159287,True,16:46
+Esplanada -> Gama,2026-11-25,D,True,23.0,0.11883827783765387,True,16:37
+Esplanada -> Gama,2026-11-25,E,True,24.0,0.0957513188496228,True,16:36
+Esplanada -> Gama,2026-11-26,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-26,A,True,23.0,0.07685691155636513,True,16:37
+Esplanada -> Gama,2026-11-26,B,True,23.0,0.07685691155636513,True,16:37
+Esplanada -> Gama,2026-11-26,C,False,14.0,0.08980975511030156,True,16:46
+Esplanada -> Gama,2026-11-26,D,True,23.0,0.07685691155636513,True,16:37
+Esplanada -> Gama,2026-11-26,E,False,14.0,0.08611617081562438,True,16:46
+Esplanada -> Gama,2026-11-27,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-27,A,True,23.0,0.1405930702511239,True,16:37
+Esplanada -> Gama,2026-11-27,B,True,23.0,0.1405930702511239,True,16:37
+Esplanada -> Gama,2026-11-27,C,False,15.0,0.30012261023568404,True,16:45
+Esplanada -> Gama,2026-11-27,D,True,23.0,0.1405930702511239,True,16:37
+Esplanada -> Gama,2026-11-27,E,False,15.0,0.29916897506925205,True,16:45
+Esplanada -> Gama,2026-11-30,Google,False,0.0,,True,
+Esplanada -> Gama,2026-11-30,A,True,22.0,0.08278688524590164,True,16:38
+Esplanada -> Gama,2026-11-30,B,True,22.0,0.08278688524590164,True,16:38
+Esplanada -> Gama,2026-11-30,C,True,23.0,0.08598360655737707,True,16:37
+Esplanada -> Gama,2026-11-30,D,True,22.0,0.08278688524590164,True,16:38
+Esplanada -> Gama,2026-11-30,E,True,23.0,0.08598360655737707,True,16:37
+Esplanada -> Gama,2026-12-01,Google,False,0.0,,True,
+Esplanada -> Gama,2026-12-01,A,True,22.0,0.1601799189621204,True,16:38
+Esplanada -> Gama,2026-12-01,B,True,22.0,0.1601799189621204,True,16:38
+Esplanada -> Gama,2026-12-01,C,True,23.0,0.16512397308650234,True,16:37
+Esplanada -> Gama,2026-12-01,D,True,22.0,0.1601799189621204,True,16:38
+Esplanada -> Gama,2026-12-01,E,True,23.0,0.16512397308650234,True,16:37
+Esplanada -> Gama,2026-12-02,Google,False,0.0,,True,
+Esplanada -> Gama,2026-12-02,A,True,22.0,0.09080747866142799,True,16:38
+Esplanada -> Gama,2026-12-02,B,True,22.0,0.09080747866142799,True,16:38
+Esplanada -> Gama,2026-12-02,C,True,23.0,0.10947026148218397,True,16:37
+Esplanada -> Gama,2026-12-02,D,True,15.0,0.021846633247527437,True,16:45
+Esplanada -> Gama,2026-12-02,E,True,23.0,0.10947026148218397,True,16:37
+Esplanada -> Gama,2026-12-03,Google,False,0.0,,True,
+Esplanada -> Gama,2026-12-03,A,True,22.0,0.1401035049118349,True,16:38
+Esplanada -> Gama,2026-12-03,B,True,22.0,0.1401035049118349,True,16:38
+Esplanada -> Gama,2026-12-03,C,True,15.0,0.0859338684186061,True,16:45
+Esplanada -> Gama,2026-12-03,D,True,15.0,0.08698751123369179,True,16:45
+Esplanada -> Gama,2026-12-03,E,True,15.0,0.0847252781307137,True,16:45
+Rodoviaria -> Samambaia Sul,2026-11-09,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-09,A,True,14.0,0.007360321177651388,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-09,B,True,14.0,0.007360321177651388,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-09,C,True,14.0,0.007360321177651388,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-09,D,True,14.0,0.007360321177651388,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-09,E,True,14.0,0.007360321177651388,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-10,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-10,A,True,14.0,0.00973360655737705,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-10,B,True,14.0,0.00973360655737705,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-10,C,True,14.0,0.00973360655737705,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-10,D,True,14.0,0.00973360655737705,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-10,E,True,14.0,0.00973360655737705,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-11,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-11,A,True,14.0,0.01315523173446671,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-11,B,True,14.0,0.01315523173446671,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-11,C,True,14.0,0.01315523173446671,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-11,D,True,14.0,0.01315523173446671,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-11,E,True,14.0,0.01315523173446671,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-12,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-12,A,False,13.0,0.020491803278688523,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-12,B,False,13.0,0.020491803278688523,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-12,C,False,13.0,0.020491803278688523,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-12,D,False,13.0,0.020491803278688523,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-12,E,False,13.0,0.020491803278688523,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-16,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-16,A,True,14.0,0.039290069096328414,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-16,B,True,14.0,0.039290069096328414,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-16,C,True,14.0,0.039290069096328414,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-16,D,True,14.0,0.039290069096328414,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-16,E,True,14.0,0.039290069096328414,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-17,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-17,A,True,14.0,0.14503642987249543,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-17,B,True,14.0,0.14503642987249543,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-17,C,True,14.0,0.14503642987249543,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-17,D,True,14.0,0.14503642987249543,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-17,E,True,14.0,0.14503642987249543,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-18,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-18,A,True,14.0,0.011349306431273644,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-18,B,True,14.0,0.011349306431273644,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-18,C,True,14.0,0.011349306431273644,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-18,D,True,14.0,0.011349306431273644,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-18,E,True,14.0,0.011349306431273644,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-19,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-19,A,True,14.0,0.009785881565741051,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-19,B,True,14.0,0.009785881565741051,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-19,C,True,14.0,0.009785881565741051,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-19,D,True,14.0,0.009785881565741051,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-19,E,True,14.0,0.009785881565741051,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-23,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-23,A,True,14.0,0.01180327868852459,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-23,B,True,14.0,0.01180327868852459,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-23,C,True,14.0,0.01180327868852459,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-23,D,True,14.0,0.01180327868852459,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-23,E,True,14.0,0.01180327868852459,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-24,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-24,A,True,14.0,0.010373975409836065,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-24,B,True,14.0,0.010373975409836065,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-24,C,True,14.0,0.010373975409836065,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-24,D,True,14.0,0.010373975409836065,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-24,E,True,14.0,0.010373975409836065,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-25,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-25,A,True,14.0,0.011118044131828238,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-25,B,True,14.0,0.011118044131828238,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-25,C,True,14.0,0.011118044131828238,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-25,D,True,14.0,0.011118044131828238,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-25,E,True,14.0,0.011118044131828238,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-26,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-26,A,True,14.0,0.009917020845982597,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-26,B,True,14.0,0.009917020845982597,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-26,C,True,14.0,0.009917020845982597,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-26,D,True,14.0,0.009917020845982597,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-26,E,True,14.0,0.009917020845982597,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-27,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-27,A,True,14.0,0.01062622042595704,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-27,B,True,14.0,0.01062622042595704,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-27,C,True,14.0,0.01062622042595704,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-27,D,True,14.0,0.01062622042595704,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-27,E,True,14.0,0.01062622042595704,True,17:02
+Rodoviaria -> Samambaia Sul,2026-11-30,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-11-30,A,True,13.0,0.13418032786885245,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-30,B,True,13.0,0.13418032786885245,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-30,C,True,13.0,0.13418032786885245,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-30,D,True,13.0,0.13418032786885245,True,17:03
+Rodoviaria -> Samambaia Sul,2026-11-30,E,True,13.0,0.13418032786885245,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-01,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-12-01,A,True,13.0,0.009293334820266903,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-01,B,True,13.0,0.009293334820266903,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-01,C,True,13.0,0.009293334820266903,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-01,D,True,13.0,0.009293334820266903,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-01,E,True,13.0,0.009293334820266903,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-02,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-12-02,A,True,13.0,0.011448313236688795,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-02,B,True,13.0,0.011448313236688795,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-02,C,True,13.0,0.011448313236688795,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-02,D,True,13.0,0.011448313236688795,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-02,E,True,13.0,0.011448313236688795,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-03,Google,False,0.0,,True,
+Rodoviaria -> Samambaia Sul,2026-12-03,A,False,13.0,0.024016858285041368,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-03,B,False,13.0,0.024016858285041368,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-03,C,False,13.0,0.024016858285041368,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-03,D,False,13.0,0.024016858285041368,True,17:03
+Rodoviaria -> Samambaia Sul,2026-12-03,E,False,13.0,0.024016858285041368,True,17:03
+Setor Comercial Sul -> Taguatinga Centro,2026-11-09,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-09,A,False,6.0,0.11910337905654066,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-09,B,False,6.0,0.11910337905654066,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-09,C,False,6.0,0.11910337905654066,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-09,D,False,6.0,0.11910337905654066,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-09,E,False,6.0,0.11910337905654066,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-10,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-10,A,True,10.0,0.03381147540983607,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-10,B,True,10.0,0.03381147540983607,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-10,C,True,10.0,0.03381147540983607,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-10,D,True,10.0,0.03381147540983607,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-10,E,True,10.0,0.03381147540983607,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-11,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-11,A,True,10.0,0.07407407407407407,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-11,B,True,10.0,0.07407407407407407,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-11,C,True,10.0,0.07407407407407407,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-11,D,True,10.0,0.07407407407407407,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-11,E,True,10.0,0.07407407407407407,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-11-12,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-12,A,True,6.0,0.045081967213114756,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-12,B,True,6.0,0.045081967213114756,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-12,C,True,6.0,0.045081967213114756,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-12,D,True,6.0,0.045081967213114756,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-12,E,True,6.0,0.045081967213114756,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-16,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-16,A,True,6.0,0.04918032786885246,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-16,B,True,6.0,0.04918032786885246,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-16,C,True,6.0,0.04918032786885246,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-16,D,True,6.0,0.04918032786885246,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-16,E,True,6.0,0.04918032786885246,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-17,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-17,A,True,6.0,0.06318306010928962,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-17,B,True,6.0,0.06318306010928962,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-17,C,True,6.0,0.06318306010928962,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-17,D,True,6.0,0.06318306010928962,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-17,E,True,6.0,0.06318306010928962,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-18,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-18,A,True,6.0,0.036181976913376664,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-18,B,True,6.0,0.036181976913376664,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-18,C,True,6.0,0.036181976913376664,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-18,D,True,6.0,0.036181976913376664,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-18,E,True,6.0,0.036181976913376664,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-19,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-19,A,True,6.0,0.049933087989294085,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-19,B,True,6.0,0.049933087989294085,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-19,C,True,6.0,0.049933087989294085,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-19,D,True,6.0,0.049933087989294085,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-19,E,True,6.0,0.049933087989294085,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-23,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-23,A,True,6.0,0.03038251366120219,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-23,B,True,6.0,0.03038251366120219,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-23,C,True,6.0,0.03038251366120219,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-23,D,True,6.0,0.03038251366120219,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-23,E,True,6.0,0.03038251366120219,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-24,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-24,A,True,6.0,0.06563780737704918,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-24,B,True,6.0,0.06563780737704918,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-24,C,True,6.0,0.06563780737704918,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-24,D,True,6.0,0.06563780737704918,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-24,E,True,6.0,0.06563780737704918,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-25,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-25,A,True,6.0,0.021498666969198478,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-25,B,True,6.0,0.021498666969198478,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-25,C,True,6.0,0.021498666969198478,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-25,D,True,6.0,0.021498666969198478,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-25,E,True,6.0,0.021498666969198478,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-26,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-26,A,True,6.0,0.019176280105241854,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-26,B,True,6.0,0.019176280105241854,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-26,C,True,6.0,0.019176280105241854,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-26,D,True,6.0,0.019176280105241854,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-26,E,True,6.0,0.019176280105241854,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-27,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-27,A,False,6.0,0.1768312065755415,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-27,B,False,6.0,0.1768312065755415,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-27,C,False,6.0,0.1768312065755415,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-27,D,False,6.0,0.1768312065755415,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-27,E,False,6.0,0.1768312065755415,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-30,Google,True,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-11-30,A,True,6.0,0.20877049180327867,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-30,B,True,6.0,0.20877049180327867,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-30,C,True,6.0,0.20877049180327867,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-30,D,True,6.0,0.20877049180327867,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-11-30,E,True,6.0,0.20877049180327867,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-01,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-12-01,A,True,6.0,0.04416192706590834,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-01,B,True,6.0,0.04416192706590834,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-01,C,True,6.0,0.04416192706590834,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-01,D,True,6.0,0.04416192706590834,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-01,E,True,6.0,0.04416192706590834,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-02,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-12-02,A,False,6.0,0.397913561847988,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-02,B,False,6.0,0.397913561847988,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-02,C,False,6.0,0.397913561847988,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-02,D,False,6.0,0.397913561847988,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-02,E,False,6.0,0.397913561847988,True,17:21
+Setor Comercial Sul -> Taguatinga Centro,2026-12-03,Google,False,0.0,,True,
+Setor Comercial Sul -> Taguatinga Centro,2026-12-03,A,True,10.0,0.0251014905946884,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-12-03,B,True,10.0,0.0251014905946884,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-12-03,C,True,10.0,0.0251014905946884,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-12-03,D,True,10.0,0.0251014905946884,True,17:18
+Setor Comercial Sul -> Taguatinga Centro,2026-12-03,E,True,10.0,0.0251014905946884,True,17:18
+Esplanada -> Sobradinho,2026-11-09,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-09,A,True,39.0,0.22281699565071925,True,16:29
+Esplanada -> Sobradinho,2026-11-09,B,True,39.0,0.2549347607895618,True,16:29
+Esplanada -> Sobradinho,2026-11-09,C,True,39.0,0.24489795918367346,True,16:29
+Esplanada -> Sobradinho,2026-11-09,D,True,39.0,0.2549347607895618,True,16:29
+Esplanada -> Sobradinho,2026-11-09,E,True,39.0,0.22816995650719304,True,16:29
+Esplanada -> Sobradinho,2026-11-10,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-10,A,True,39.0,0.09272540983606557,True,16:29
+Esplanada -> Sobradinho,2026-11-10,B,True,39.0,0.06813524590163934,True,16:29
+Esplanada -> Sobradinho,2026-11-10,C,True,39.0,0.06813524590163934,True,16:29
+Esplanada -> Sobradinho,2026-11-10,D,True,39.0,0.06813524590163934,True,16:29
+Esplanada -> Sobradinho,2026-11-10,E,True,39.0,0.06813524590163934,True,16:29
+Esplanada -> Sobradinho,2026-11-11,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-11,A,True,39.0,0.08237198947581463,True,16:29
+Esplanada -> Sobradinho,2026-11-11,B,True,39.0,0.059299736895365315,True,16:29
+Esplanada -> Sobradinho,2026-11-11,C,True,39.0,0.059299736895365315,True,16:29
+Esplanada -> Sobradinho,2026-11-11,D,True,39.0,0.059299736895365315,True,16:29
+Esplanada -> Sobradinho,2026-11-11,E,True,39.0,0.059299736895365315,True,16:29
+Esplanada -> Sobradinho,2026-11-12,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-12,A,True,38.0,0.07672131147540984,True,16:30
+Esplanada -> Sobradinho,2026-11-12,B,True,38.0,0.055245901639344265,True,16:30
+Esplanada -> Sobradinho,2026-11-12,C,True,38.0,0.055245901639344265,True,16:30
+Esplanada -> Sobradinho,2026-11-12,D,True,38.0,0.055245901639344265,True,16:30
+Esplanada -> Sobradinho,2026-11-12,E,True,38.0,0.055245901639344265,True,16:30
+Esplanada -> Sobradinho,2026-11-16,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-16,A,True,38.0,0.0514835388158786,True,16:30
+Esplanada -> Sobradinho,2026-11-16,B,True,38.0,0.039696518086980076,True,16:30
+Esplanada -> Sobradinho,2026-11-16,C,True,38.0,0.039696518086980076,True,16:30
+Esplanada -> Sobradinho,2026-11-16,D,True,38.0,0.039696518086980076,True,16:30
+Esplanada -> Sobradinho,2026-11-16,E,True,38.0,0.039696518086980076,True,16:30
+Esplanada -> Sobradinho,2026-11-17,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-17,A,True,38.0,0.07058287795992714,True,16:30
+Esplanada -> Sobradinho,2026-11-17,B,True,38.0,0.052481785063752284,True,16:30
+Esplanada -> Sobradinho,2026-11-17,C,True,38.0,0.052481785063752284,True,16:30
+Esplanada -> Sobradinho,2026-11-17,D,True,38.0,0.052481785063752284,True,16:30
+Esplanada -> Sobradinho,2026-11-17,E,True,38.0,0.052481785063752284,True,16:30
+Esplanada -> Sobradinho,2026-11-18,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-18,A,True,38.0,0.048792317392569604,True,16:30
+Esplanada -> Sobradinho,2026-11-18,B,True,38.0,0.03589096905616452,True,16:30
+Esplanada -> Sobradinho,2026-11-18,C,True,38.0,0.03589096905616452,True,16:30
+Esplanada -> Sobradinho,2026-11-18,D,True,38.0,0.03589096905616452,True,16:30
+Esplanada -> Sobradinho,2026-11-18,E,True,38.0,0.03589096905616452,True,16:30
+Esplanada -> Sobradinho,2026-11-19,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-19,A,False,38.0,0.4308297089327534,True,16:30
+Esplanada -> Sobradinho,2026-11-19,B,False,38.0,0.45249247239879553,True,16:30
+Esplanada -> Sobradinho,2026-11-19,C,False,38.0,0.45249247239879553,True,16:30
+Esplanada -> Sobradinho,2026-11-19,D,False,38.0,0.45249247239879553,True,16:30
+Esplanada -> Sobradinho,2026-11-19,E,False,38.0,0.45249247239879553,True,16:30
+Esplanada -> Sobradinho,2026-11-23,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-23,A,True,39.0,0.04604735883424409,True,16:29
+Esplanada -> Sobradinho,2026-11-23,B,True,39.0,0.03832422586520947,True,16:29
+Esplanada -> Sobradinho,2026-11-23,C,True,39.0,0.03832422586520947,True,16:29
+Esplanada -> Sobradinho,2026-11-23,D,True,39.0,0.04313296903460838,True,16:29
+Esplanada -> Sobradinho,2026-11-23,E,True,39.0,0.04313296903460838,True,16:29
+Esplanada -> Sobradinho,2026-11-24,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-24,A,True,39.0,0.09170081967213115,True,16:29
+Esplanada -> Sobradinho,2026-11-24,B,True,39.0,0.09170081967213115,True,16:29
+Esplanada -> Sobradinho,2026-11-24,C,True,39.0,0.09170081967213115,True,16:29
+Esplanada -> Sobradinho,2026-11-24,D,True,39.0,0.09170081967213115,True,16:29
+Esplanada -> Sobradinho,2026-11-24,E,True,39.0,0.09170081967213115,True,16:29
+Esplanada -> Sobradinho,2026-11-25,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-25,A,True,39.0,0.07640819104883999,True,16:29
+Esplanada -> Sobradinho,2026-11-25,B,True,39.0,0.07640819104883999,True,16:29
+Esplanada -> Sobradinho,2026-11-25,C,True,39.0,0.07640819104883999,True,16:29
+Esplanada -> Sobradinho,2026-11-25,D,True,39.0,0.07640819104883999,True,16:29
+Esplanada -> Sobradinho,2026-11-25,E,True,39.0,0.07640819104883999,True,16:29
+Esplanada -> Sobradinho,2026-11-26,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-26,A,True,39.0,0.06086824529447481,True,16:29
+Esplanada -> Sobradinho,2026-11-26,B,True,39.0,0.049534507184780405,True,16:29
+Esplanada -> Sobradinho,2026-11-26,C,True,39.0,0.049534507184780405,True,16:29
+Esplanada -> Sobradinho,2026-11-26,D,True,39.0,0.049534507184780405,True,16:29
+Esplanada -> Sobradinho,2026-11-26,E,True,39.0,0.049534507184780405,True,16:29
+Esplanada -> Sobradinho,2026-11-27,Google,True,0.0,,True,
+Esplanada -> Sobradinho,2026-11-27,A,True,39.0,0.05462967167703557,True,16:29
+Esplanada -> Sobradinho,2026-11-27,B,True,39.0,0.04445756323509379,True,16:29
+Esplanada -> Sobradinho,2026-11-27,C,True,39.0,0.04445756323509379,True,16:29
+Esplanada -> Sobradinho,2026-11-27,D,True,39.0,0.04445756323509379,True,16:29
+Esplanada -> Sobradinho,2026-11-27,E,True,39.0,0.04445756323509379,True,16:29
+Esplanada -> Sobradinho,2026-11-30,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-11-30,A,True,38.0,0.0840983606557377,True,16:30
+Esplanada -> Sobradinho,2026-11-30,B,True,38.0,0.09815573770491805,True,16:30
+Esplanada -> Sobradinho,2026-11-30,C,True,38.0,0.09815573770491805,True,16:30
+Esplanada -> Sobradinho,2026-11-30,D,True,38.0,0.09815573770491805,True,16:30
+Esplanada -> Sobradinho,2026-11-30,E,True,38.0,0.09815573770491805,True,16:30
+Esplanada -> Sobradinho,2026-12-01,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-12-01,A,True,38.0,0.0708152113304338,True,16:30
+Esplanada -> Sobradinho,2026-12-01,B,True,38.0,0.0708152113304338,True,16:30
+Esplanada -> Sobradinho,2026-12-01,C,True,38.0,0.0708152113304338,True,16:30
+Esplanada -> Sobradinho,2026-12-01,D,True,38.0,0.0708152113304338,True,16:30
+Esplanada -> Sobradinho,2026-12-01,E,True,38.0,0.0708152113304338,True,16:30
+Esplanada -> Sobradinho,2026-12-02,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-12-02,A,True,38.0,0.21355507383823327,True,16:30
+Esplanada -> Sobradinho,2026-12-02,B,True,38.0,0.21355507383823327,True,16:30
+Esplanada -> Sobradinho,2026-12-02,C,True,38.0,0.21355507383823327,True,16:30
+Esplanada -> Sobradinho,2026-12-02,D,True,38.0,0.21355507383823327,True,16:30
+Esplanada -> Sobradinho,2026-12-02,E,True,38.0,0.21355507383823327,True,16:30
+Esplanada -> Sobradinho,2026-12-03,Google,False,0.0,,True,
+Esplanada -> Sobradinho,2026-12-03,A,True,38.0,0.06709225572530912,True,16:30
+Esplanada -> Sobradinho,2026-12-03,B,True,38.0,0.07778363134897269,True,16:30
+Esplanada -> Sobradinho,2026-12-03,C,True,38.0,0.07778363134897269,True,16:30
+Esplanada -> Sobradinho,2026-12-03,D,True,38.0,0.07778363134897269,True,16:30
+Esplanada -> Sobradinho,2026-12-03,E,True,38.0,0.07778363134897269,True,16:30
+W3 Sul -> Taguatinga Centro,2026-11-09,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-09,A,True,16.0,0.031783205085312814,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-09,B,True,16.0,0.031783205085312814,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-09,C,True,16.0,0.031783205085312814,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-09,D,True,16.0,0.031783205085312814,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-09,E,True,16.0,0.04048176647708263,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-10,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-10,A,True,16.0,0.016137295081967214,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-10,B,True,16.0,0.016137295081967214,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-10,C,True,16.0,0.016137295081967214,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-10,D,True,16.0,0.016137295081967214,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-10,E,True,16.0,0.016137295081967214,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-11,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-11,A,True,16.0,0.025500910746812388,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-11,B,True,16.0,0.025500910746812388,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-11,C,True,16.0,0.025500910746812388,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-11,D,True,16.0,0.025500910746812388,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-11,E,True,16.0,0.025500910746812388,True,17:14
+W3 Sul -> Taguatinga Centro,2026-11-12,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-12,A,True,10.0,0.040327868852459016,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-12,B,True,10.0,0.040327868852459016,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-12,C,True,10.0,0.040327868852459016,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-12,D,True,10.0,0.040327868852459016,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-12,E,True,5.0,0.029344262295081972,True,17:25
+W3 Sul -> Taguatinga Centro,2026-11-16,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-16,A,True,10.0,0.05419319875355644,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-16,B,True,10.0,0.05419319875355644,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-16,C,True,10.0,0.05419319875355644,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-16,D,True,10.0,0.05419319875355644,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-16,E,False,5.0,0.0682834304294811,True,17:25
+W3 Sul -> Taguatinga Centro,2026-11-17,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-17,A,True,10.0,0.056466302367941715,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-17,B,True,10.0,0.056466302367941715,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-17,C,True,10.0,0.056466302367941715,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-17,D,True,10.0,0.056466302367941715,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-17,E,True,9.0,0.056124772313296906,True,17:21
+W3 Sul -> Taguatinga Centro,2026-11-18,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-18,A,True,10.0,0.03298089048404306,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-18,B,True,10.0,0.03298089048404306,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-18,C,True,10.0,0.03298089048404306,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-18,D,True,10.0,0.03298089048404306,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-18,E,True,9.0,0.03268988262683092,True,17:21
+W3 Sul -> Taguatinga Centro,2026-11-19,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-19,A,True,10.0,0.05654064904650385,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-19,B,True,10.0,0.05654064904650385,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-19,C,True,10.0,0.05654064904650385,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-19,D,True,10.0,0.05654064904650385,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-19,E,True,10.0,0.05654064904650385,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-23,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-23,A,True,10.0,0.03723132969034608,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-23,B,True,10.0,0.03723132969034608,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-23,C,True,10.0,0.03723132969034608,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-23,D,True,10.0,0.03723132969034608,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-23,E,True,10.0,0.03723132969034608,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-24,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-24,A,True,10.0,0.05936219262295082,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-24,B,True,10.0,0.05936219262295082,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-24,C,True,10.0,0.05936219262295082,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-24,D,True,10.0,0.05936219262295082,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-24,E,True,10.0,0.05936219262295082,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-25,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-25,A,True,10.0,0.020761245674740483,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-25,B,True,10.0,0.020761245674740483,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-25,C,True,10.0,0.020761245674740483,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-25,D,True,10.0,0.020761245674740483,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-25,E,True,10.0,0.020761245674740483,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-26,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-26,A,True,10.0,0.01851851851851852,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-26,B,True,10.0,0.01851851851851852,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-26,C,True,10.0,0.01851851851851852,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-26,D,True,10.0,0.01851851851851852,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-26,E,True,10.0,0.01851851851851852,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-27,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-27,A,False,10.0,0.1840061759229826,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-27,B,False,10.0,0.1840061759229826,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-27,C,False,10.0,0.1840061759229826,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-27,D,False,10.0,0.1840061759229826,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-27,E,False,10.0,0.1840061759229826,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-30,Google,True,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-11-30,A,True,10.0,0.2021311475409836,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-30,B,True,10.0,0.2021311475409836,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-30,C,True,10.0,0.2021311475409836,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-30,D,True,10.0,0.2021311475409836,True,17:20
+W3 Sul -> Taguatinga Centro,2026-11-30,E,True,10.0,0.2021311475409836,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-01,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-12-01,A,True,10.0,0.02799152447864392,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-01,B,True,10.0,0.02799152447864392,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-01,C,True,10.0,0.02799152447864392,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-01,D,True,10.0,0.028288911192892455,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-01,E,True,10.0,0.028288911192892455,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-02,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-12-02,A,False,10.0,0.3876507248340333,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-02,B,False,10.0,0.3876507248340333,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-02,C,False,10.0,0.3876507248340333,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-02,D,False,10.0,0.3876507248340333,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-02,E,False,10.0,0.3876507248340333,True,17:20
+W3 Sul -> Taguatinga Centro,2026-12-03,Google,False,0.0,,True,
+W3 Sul -> Taguatinga Centro,2026-12-03,A,True,16.0,0.0268059127955623,True,17:14
+W3 Sul -> Taguatinga Centro,2026-12-03,B,True,16.0,0.0268059127955623,True,17:14
+W3 Sul -> Taguatinga Centro,2026-12-03,C,True,16.0,0.0268059127955623,True,17:14
+W3 Sul -> Taguatinga Centro,2026-12-03,D,True,16.0,0.0268059127955623,True,17:14
+W3 Sul -> Taguatinga Centro,2026-12-03,E,True,16.0,0.0268059127955623,True,17:14

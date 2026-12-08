@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calango no Ponto</title>
+<meta name="description" content="Saiba a hora certa de sair de casa para chegar no horário de ônibus no DF, com base em semanas de GPS real da frota.">
+<meta name="theme-color" content="#C94016">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=DM+Mono:wght@400;500&family=Figtree:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{
+  --laranja:#E34C20; --laranja-forte:#C94016; --tinta:#311E13; --texto2:#5E4D43; --creme:#F9F5EC; --bege:#EFE6D8;
+  --verde:#2E7D4A; --amarelo:#F7C548; --branco:#FFFFFF; --linha:#E2D7C8;
+  --raio:22px; --sombra:0 18px 40px -18px rgba(49,30,19,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--tinta);font-family:Figtree,system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--laranja-forte)} a:hover{color:var(--tinta)}
+button,input,select{font:inherit;color:inherit}
+.mono{font-family:"DM Mono",ui-monospace,monospace}
+.rotulo{font-family:"DM Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--laranja-forte)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;font-family:Archivo,system-ui,sans-serif;font-stretch:72%;font-weight:900;line-height:.95;letter-spacing:-.01em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+header.topo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0 6px}
+header.topo img{height:64px;width:auto;display:block}
+@media(max-width:600px){header.topo img{height:54px}}
+header.topo nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+header.topo nav a.nav-contato{border:2px solid var(--laranja-forte);color:var(--laranja-forte);border-radius:999px;padding:6px 16px;font-weight:700}
+header.topo nav a.nav-contato:hover{background:var(--laranja-forte);color:#fff}
+@media(max-width:900px){
+  header.topo{flex-wrap:wrap;row-gap:10px}
+  header.topo nav{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-bottom:4px;scrollbar-width:none}
+  header.topo nav::-webkit-scrollbar{display:none}
+  header.topo nav a{flex:none;background:var(--branco);border:1px solid var(--linha);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+  header.topo nav a.nav-contato{border:2px solid var(--laranja-forte);padding:7px 14px}
+}
+section[id],form[id]{scroll-margin-top:16px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+header.topo nav a{color:var(--tinta);text-decoration:none;font-weight:500}
+header.topo nav a:hover{color:var(--laranja-forte)}
+.so-grande{display:none}
+@media(min-width:760px){.so-grande{display:inline}}
+
+.heroi{position:relative;padding:4px 0 40px;overflow:hidden}
+.heroi-grade{position:relative;display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:980px){.heroi-grade{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}}
+.heroi h1{font-size:clamp(44px,8.4vw,78px);margin-top:12px}
+.heroi h1 .h1-linha{white-space:nowrap}
+.heroi h1 em{font-style:italic;color:var(--laranja)}
+.heroi p.lead{font-size:18px;color:var(--texto2);max-width:520px;margin:22px 0 0}
+.estrada{display:block;width:100%;max-width:620px;height:auto;margin-top:18px;overflow:hidden}
+.estrada path{fill:none;stroke:#CDBBA4;stroke-width:6;stroke-linecap:round;stroke-dasharray:0 16}
+.heroi-grade>*{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){.estrada .onibus{display:none}}
+
+.cartao{background:var(--branco);border-radius:28px;box-shadow:var(--sombra);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cartao h2{font-size:30px}
+#mapa{height:250px;border-radius:18px;border:1px solid var(--linha);z-index:0}
+.alternar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--texto2)}
+.pilula{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--tinta);background:var(--branco);cursor:pointer;font-weight:600;font-size:14px}
+.pilula[aria-pressed="true"]{background:var(--tinta);color:var(--branco)}
+.pilula.suave{border-color:var(--linha);font-weight:500}
+.campo{display:flex;flex-direction:column;gap:6px;position:relative}
+.campo label{font-size:13px;font-weight:600;color:var(--texto2)}
+.campo .linha-campo{display:flex;gap:8px}
+.campo input,.campo select{flex:1;min-width:0;min-height:48px;border:1.5px solid var(--linha);border-radius:14px;padding:10px 14px;background:var(--creme)}
+.campo input:focus,.campo select:focus{outline:3px solid #F2B79F;border-color:var(--laranja-forte)}
+.campo .marca{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-weight:800;font-size:13px;color:#fff;flex-shrink:0;align-self:center}
+.marca.a{background:var(--tinta)} .marca.b{background:var(--laranja-forte)}
+.btn-icone{min-width:48px;min-height:48px;border-radius:14px;border:1.5px solid var(--linha);background:var(--branco);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.sugestoes{list-style:none;margin:0;padding:6px;border:1px solid var(--linha);border-radius:14px;background:var(--branco);box-shadow:var(--sombra);position:absolute;top:100%;left:0;right:0;z-index:20}
+.sugestoes button{width:100%;text-align:left;padding:10px 12px;border:0;background:none;border-radius:10px;cursor:pointer;font-size:14px}
+.sugestoes button:hover,.sugestoes button:focus{background:var(--bege)}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.btn-principal{min-height:56px;border:0;border-radius:999px;background:var(--laranja-forte);color:#fff;font-weight:800;font-size:17px;cursor:pointer;padding:0 24px}
+.btn-principal:hover{background:var(--tinta)}
+.btn-principal:disabled{opacity:.6;cursor:wait}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.erro{background:#FBE3DA;color:#7A2A10;border-radius:14px;padding:12px 14px;font-size:14px}
+
+#resultado{padding:8px 20px 56px}
+.cabecalho-res{display:flex;flex-direction:column;gap:8px;margin:6px 0 18px}
+.cabecalho-res h2{font-size:clamp(34px,6vw,52px)}
+.aviso-chuva{display:flex;gap:12px;align-items:flex-start;background:var(--amarelo);border-radius:18px;padding:14px 16px;margin-bottom:18px;font-size:15px}
+.rotas{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.rotas{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.rota{background:var(--branco);border-radius:26px;box-shadow:var(--sombra);overflow:hidden;display:flex;flex-direction:column}
+.rota .topo-rota{background:var(--laranja-forte);color:#fff;padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.rota .topo-rota .pequeno{font-size:14px;font-weight:600}
+.rota .hora{font-family:Archivo,system-ui,sans-serif;font-size:72px;font-weight:900;font-stretch:70%;line-height:.9;letter-spacing:-.02em}
+.barra{height:10px;border-radius:999px;background:rgba(255,255,255,.3);overflow:hidden}
+.barra>div{height:100%;background:#fff;border-radius:999px}
+.rota .corpo{padding:18px 22px 22px;display:flex;flex-direction:column;gap:14px}
+.chip-linha{display:inline-flex;align-items:center;gap:6px;font-family:"DM Mono",monospace;font-weight:500;font-size:14px;padding:4px 10px;border-radius:8px;background:var(--tinta);color:#fff}
+.chip-linha.metro{background:var(--verde)}
+.chip-linha.supos{background:var(--bege);color:var(--tinta)}
+.linha-do-tempo{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.linha-do-tempo li{display:grid;grid-template-columns:52px 22px minmax(0,1fr);gap:8px;align-items:start;padding-bottom:14px;position:relative}
+.linha-do-tempo li:not(:last-child)::after{content:"";position:absolute;left:70px;top:16px;bottom:-2px;width:2px;background:var(--linha)}
+.linha-do-tempo .t{font-family:"DM Mono",monospace;font-size:14px;color:var(--texto2);padding-top:1px}
+.linha-do-tempo .ponto{width:14px;height:14px;border-radius:50%;border:2.5px solid var(--tinta);background:#fff;margin:4px 0 0 3px;position:relative;z-index:1}
+.linha-do-tempo .ponto.cheio{background:var(--laranja-forte);border-color:var(--laranja-forte)}
+.linha-do-tempo .ponto.fim{background:var(--tinta)}
+.linha-do-tempo b{display:block;font-weight:700}
+.linha-do-tempo small{color:var(--texto2);font-size:14px}
+.comparar{background:var(--creme);border-radius:16px;padding:12px 14px;font-size:14px}
+.nota{font-size:13px;color:var(--texto2)}
+.mini-curva{width:100%;max-width:380px;height:auto;display:block}
+.passo-a-passo summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--laranja-forte)}
+.outras{margin-top:26px}
+.outras summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.rota-ruim{background:var(--bege);border-radius:20px;padding:16px 18px;margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.acoes-res{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.carregando{background:#fff;border-radius:24px;padding:22px 22px 20px;margin:12px 0 8px;box-shadow:0 10px 30px rgba(49,30,19,.08)}
+.carregando .estrada-c{position:relative;height:44px;margin-bottom:10px}
+.carregando .estrada-c::before{content:"";position:absolute;left:0;right:0;bottom:6px;border-bottom:4px dotted #D6C7B5}
+.carregando .onibus-c{position:absolute;bottom:4px;left:0;width:64px;height:36px;animation:vai 3.2s linear infinite}
+@keyframes vai{from{left:-64px}to{left:100%}}
+.carregando .estrada-c{overflow:hidden}
+.carregando .barra{height:14px;border-radius:999px;background:var(--bege);overflow:hidden}
+.carregando .barra i{display:block;height:100%;width:3%;border-radius:999px;background:linear-gradient(90deg,var(--laranja),var(--laranja-forte));transition:width .6s ease-out}
+.carregando .etapa{margin:14px 0 0;font-weight:700;font-size:17px;color:var(--tinta)}
+.carregando .sub{margin:4px 0 0;font-size:14px;color:var(--texto2)}
+@media (prefers-reduced-motion:reduce){.carregando .onibus-c{animation:none;left:calc(50% - 32px)}.carregando .barra i{transition:none}}
+
+section.bloco{padding:64px 0;border-top:1px solid var(--linha)}
+section.bloco h2{font-size:clamp(38px,6vw,60px);max-width:760px;margin-top:10px}
+.passos{display:grid;gap:28px;margin-top:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.passos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.passos li{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:20px;align-items:center}
+.passos .ilu-passo{order:2}
+.passos .ilu{width:100%;height:auto;display:block}
+@media(max-width:520px){.passos li{grid-template-columns:minmax(0,1fr) 112px;gap:12px}}
+@media(min-width:820px){.passos li{display:flex;flex-direction:column;align-items:stretch;gap:6px}.passos .ilu-passo{order:0;width:200px}}
+.passos .num{font-family:Archivo,system-ui,sans-serif;font-size:72px;font-weight:900;font-stretch:65%;line-height:1}
+.passos li:last-child .num{color:var(--laranja)}
+.passos h3{font-size:24px;font-stretch:85%;font-weight:800;margin:12px 0 6px;line-height:1.1}
+.passos p{margin:0;color:var(--texto2)}
+.recursos{display:grid;gap:18px;margin-top:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.recursos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rec{border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:10px;min-height:220px}
+.rec h3{font-size:26px;font-stretch:85%;font-weight:800;line-height:1.1}
+.rec p{margin:0}
+.rec .grande{font-family:Archivo,system-ui,sans-serif;font-size:clamp(40px,4.2vw,58px);font-weight:900;font-stretch:65%;line-height:.9;margin-top:auto}
+.rec.escuro{background:var(--tinta);color:#fff} .rec.escuro p{color:#E8DDD3}
+.rec.laranja{background:var(--laranja-forte);color:#fff}
+.rec.amarelo{background:var(--amarelo)}
+.rec.bege{background:var(--bege)}
+.titulo-confiar{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:20px;align-items:end}
+.titulo-confiar .garagem{width:100%;height:auto;display:block}
+@media(max-width:600px){.titulo-confiar{grid-template-columns:minmax(0,1fr) 112px;gap:10px}}
+.link-contato{color:var(--laranja-forte);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.titulo-contato{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:16px;align-items:end}
+.calango-duvida{width:100%;height:auto;display:block}
+@media(max-width:600px){.titulo-contato{grid-template-columns:minmax(0,1fr) 104px;gap:10px}}
+.dica{margin:-4px 0 0;font-size:14px;color:var(--texto2)}
+.contato{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:900px){.contato{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.contato-cartao{background:var(--branco);border-radius:24px;box-shadow:var(--sombra);padding:24px;display:flex;flex-direction:column;gap:10px}
+.contato-rotulo{font-size:14px;color:var(--texto2)}
+.contato-email{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:clamp(17px,4.6vw,28px);color:var(--laranja-forte);text-decoration:none;overflow-wrap:anywhere}
+.contato-email:hover{text-decoration:underline}
+.contato-botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.contato-botoes .btn-principal{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;width:auto}
+.contato-ok{font-size:14px;color:var(--verde);min-height:20px}
+footer{padding:40px 0 56px;border-top:1px solid var(--linha);font-size:14px;color:var(--texto2)}
+footer .wrap{display:flex;flex-direction:column;gap:10px}
+.leaflet-container{font-family:Figtree,system-ui,sans-serif}
+.pino{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.pino span{transform:rotate(45deg);color:#fff;font-weight:800;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topo">
+    <a href="#" aria-label="Calango no Ponto, início"><img src="logo-pequeno.png" alt="Calango no Ponto" width="191" height="64"></a>
+    <nav aria-label="Seções">
+      <a href="#form">Planejar viagem</a>
+      <a href="#como">Como funciona</a>
+      <a href="#confiar">Por que confiar</a>
+      <a href="#contato" class="nav-contato">Contato</a>
+    </nav>
+  </header>
+</div>
+
+<main>
+<section class="heroi">
+  
+  
+  
+  <div class="wrap heroi-grade">
+    <div>
+      <span class="rotulo">Planejador de rotas · feito com o GPS de toda a frota de ônibus do DF</span>
+      <h1><span class="h1-linha">Planeje.</span><br><span class="h1-linha">Saia na hora.</span><br><em>Chegue no ponto.</em></h1>
+      <p class="lead">O Google diz a hora de sair. <b>O Calango confere o que os ônibus do DF realmente fizeram nas últimas semanas</b> e ajusta esse horário à realidade da nossa região. Diga a que horas você quer chegar, que a gente faz o resto: seguindo o nosso horário, <b>você chega a tempo em mais de 8 de cada 10 dias</b>. Planeje na véspera e durma tranquilo.</p>
+      <svg class="estrada" viewBox="0 0 600 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <path id="caminho" d="M-90 75 C 60 55, 160 55, 260 70 S 440 88, 520 66 S 640 56, 700 62"></path>
+        <g class="onibus"><g transform="scale(1.2)"><rect x="-34" y="-30" width="68" height="26" rx="7" fill="#C94016"></rect><rect x="-29" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"></rect><rect x="-15" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"></rect><rect x="-1" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"></rect><rect x="13" y="-26" width="9" height="18" rx="2" fill="#F9F5EC"></rect><rect x="25" y="-26" width="6" height="10" rx="2" fill="#F9F5EC"></rect><rect x="-34" y="-11" width="68" height="3" fill="#311E13" opacity=".25"></rect><circle cx="-19" cy="-4" r="6" fill="#311E13"></circle><circle cx="-19" cy="-4" r="2.4" fill="#F9F5EC"></circle><circle cx="19" cy="-4" r="6" fill="#311E13"></circle><circle cx="19" cy="-4" r="2.4" fill="#F9F5EC"></circle></g><animateMotion dur="8s" repeatCount="indefinite" rotate="auto"><mpath href="#caminho"></mpath></animateMotion></g>
+      </svg>
+    </div>
+
+    <form class="cartao" id="form" novalidate>
+      <h2>Para onde você vai?</h2>
+      <div class="alternar" role="group" aria-label="O que marcar ao tocar no mapa">
+        <span>Toque no mapa para marcar:</span>
+        <button type="button" class="pilula" id="alvo-a" aria-pressed="true">A · origem</button>
+        <button type="button" class="pilula" id="alvo-b" aria-pressed="false">B · destino</button>
+      </div>
+      <div id="mapa" role="application" aria-label="Mapa para marcar origem e destino"></div>
+
+      <div class="campo">
+        <label for="txt-a">De onde você sai</label>
+        <div class="linha-campo">
+          <span class="marca a" aria-hidden="true">A</span>
+          <input id="txt-a" autocomplete="off" placeholder="Endereço, quadra ou lugar" aria-describedby="ajuda-busca">
+          <button type="button" class="btn-icone" id="gps" aria-label="Usar minha localização como origem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#311E13" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg>
+          </button>
+        </div>
+        <ul class="sugestoes" id="sug-a" hidden></ul>
+      </div>
+      <div class="campo">
+        <label for="txt-b">Para onde vai</label>
+        <div class="linha-campo">
+          <span class="marca b" aria-hidden="true">B</span>
+          <input id="txt-b" autocomplete="off" placeholder="Endereço, quadra ou lugar">
+        </div>
+        <ul class="sugestoes" id="sug-b" hidden></ul>
+      </div>
+      <span class="sr" id="ajuda-busca">Digite e escolha uma sugestão, ou toque no mapa.</span>
+
+      <div class="duas">
+        <div class="campo"><label for="hora">Chegar até</label><input id="hora" type="time" value="08:00" required></div>
+        <div class="campo"><label for="dia">Dia</label><select id="dia" aria-describedby="dica-dia"></select></div>
+      </div>
+      <p class="dica" id="dica-dia">Planeje com até 7 dias de antecedência: hoje, amanhã ou na semana que vem.</p>
+      <button class="btn-principal" id="calcular" type="submit">Calcular a hora de sair</button>
+      <div id="msg" role="alert"></div>
+
+      <div>
+        <div class="campo"><label id="rot-fav">Seus trajetos salvos</label></div>
+        <div class="chips" id="favoritos" aria-labelledby="rot-fav"></div>
+      </div>
+      <div>
+        <div class="campo"><label id="rot-ex">Viagens de exemplo</label></div>
+        <div class="chips" id="exemplos" aria-labelledby="rot-ex"></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="resultado" class="wrap" aria-live="polite"></section>
+
+<section class="bloco" id="como">
+  <div class="wrap">
+    <span class="rotulo">Como funciona</span>
+    <h2>Chegue na hora em três passos:</h2>
+    <ol class="passos" style="list-style:none;margin:36px 0 0;padding:0">
+      
+      <li><div class="ilu-passo"><svg viewBox="0 0 200 120" class="ilu" aria-hidden="true"><path d="M40 92 C 80 60, 120 110, 160 70" fill="none" stroke="#CDBBA4" stroke-width="5" stroke-dasharray="0 12" stroke-linecap="round"/><g transform="translate(40 92)"><path d="M0 0 C -14 -16 -16 -24 -16 -30 A 16 16 0 0 1 16 -30 C 16 -24 14 -16 0 0 Z" fill="#311E13"/><circle cy="-30" r="8" fill="#F9F5EC"/><text y="-26" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="11" fill="#311E13">A</text></g><g transform="translate(160 70)"><path d="M0 0 C -14 -16 -16 -24 -16 -30 A 16 16 0 0 1 16 -30 C 16 -24 14 -16 0 0 Z" fill="#C94016"/><circle cy="-30" r="8" fill="#F9F5EC"/><text y="-26" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="11" fill="#C94016">B</text></g></svg></div><div class="txt-passo"><div class="num">01</div><h3>Marque o trajeto</h3><p>De onde sai, aonde vai, o dia e a que horas precisa chegar: pode ser hoje, amanhã ou semana que vem.</p></div></li>
+      <li><div class="ilu-passo"><svg viewBox="0 0 200 120" class="ilu" aria-hidden="true"><path d="M10 96 L 190 96" stroke="#CDBBA4" stroke-width="5" stroke-dasharray="0 12" stroke-linecap="round"/><g transform="translate(150 50)"><rect x="-3" y="0" width="6" height="46" fill="#311E13"/><rect x="-14" y="-16" width="28" height="20" rx="4" fill="#311E13"/><rect x="-9" y="-12" width="18" height="12" rx="2" fill="#F9F5EC"/></g><g transform="translate(78 96) scale(1.35)"><g><rect x="-34" y="-30" width="68" height="26" rx="7" fill="#C94016"/><rect x="-29" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="-15" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="-1" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="13" y="-26" width="9" height="18" rx="2" fill="#F9F5EC"/><rect x="25" y="-26" width="6" height="10" rx="2" fill="#F9F5EC"/><rect x="-34" y="-11" width="68" height="3" fill="#311E13" opacity=".25"/><circle cx="-19" cy="-4" r="6" fill="#311E13"/><circle cx="-19" cy="-4" r="2.4" fill="#F9F5EC"/><circle cx="19" cy="-4" r="6" fill="#311E13"/><circle cx="19" cy="-4" r="2.4" fill="#F9F5EC"/></g></g></svg></div><div class="txt-passo"><div class="num">02</div><h3>Revivemos cada rota</h3><p>Pegamos as rotas do Google e calibramos para você: veja o tempo de espera típico, quanto tempo você deve passar dentro do ônibus e as possibilidades de atraso. Nosso calanguinho conhece cada pedaço da sua rota, pode confiar!</p></div></li>
+      <li><div class="ilu-passo"><svg viewBox="0 0 200 120" class="ilu" aria-hidden="true"><g transform="translate(100 62)"><circle r="40" fill="#F9F5EC" stroke="#311E13" stroke-width="6"/><path d="M0 -24 V0 L16 10" stroke="#311E13" stroke-width="6" stroke-linecap="round" fill="none"/><circle r="4" fill="#311E13"/><g transform="translate(30 26)"><circle r="16" fill="#2E7D4A"/><path d="M-7 0 l5 5 l9 -10" stroke="#F9F5EC" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div><div class="txt-passo"><div class="num">03</div><h3>Saia na hora certa</h3><p>Tudo pronto! A gente te dá o último horário <b>bom</b> para sair, e agora é só alegria: você chega a tempo em mais de 8 de cada 10 dias.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="bloco" id="confiar">
+  <div class="wrap">
+    <div class="titulo-confiar">
+      <div><span class="rotulo">Por que confiar</span>
+      <h2>Feito com o ônibus que passa</h2></div>
+      <svg class="garagem" viewBox="0 0 220 140" aria-hidden="true">
+        <defs><clipPath id="porta-garagem"><rect x="52" y="72" width="116" height="56"/></clipPath></defs>
+        <path d="M6 128 H214" stroke="#CDBBA4" stroke-width="5" stroke-dasharray="0 12" stroke-linecap="round"/>
+        <path d="M24 62 L110 22 L196 62 V128 H24 Z" fill="#E3D6C4"/>
+        <path d="M14 66 L110 20 L206 66" fill="none" stroke="#311E13" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="110" y="56" text-anchor="middle" font-family="DM Mono, monospace" font-size="11" letter-spacing="2" fill="#5E4D43">GARAGEM</text>
+        <rect x="52" y="72" width="116" height="56" fill="#311E13"/>
+        <g clip-path="url(#porta-garagem)"><g transform="translate(118 127) scale(1.25)"><g><rect x="-34" y="-30" width="68" height="26" rx="7" fill="#C94016"/><rect x="-29" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="-15" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="-1" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="13" y="-26" width="9" height="18" rx="2" fill="#F9F5EC"/><rect x="25" y="-26" width="6" height="10" rx="2" fill="#F9F5EC"/><rect x="-34" y="-11" width="68" height="3" fill="#311E13" opacity=".25"/><circle cx="-19" cy="-4" r="6" fill="#311E13"/><circle cx="-19" cy="-4" r="2.4" fill="#F9F5EC"/><circle cx="19" cy="-4" r="6" fill="#311E13"/><circle cx="19" cy="-4" r="2.4" fill="#F9F5EC"/></g></g></g>
+        <rect x="48" y="68" width="124" height="22" rx="3" fill="#8C7A6B"/>
+        <path d="M52 75 H168 M52 82 H168" stroke="#6F5F52" stroke-width="2"/>
+        <text x="186" y="36" font-family="Archivo, sans-serif" font-weight="900" font-size="18" fill="#E34C20">z</text>
+        <text x="198" y="22" font-family="Archivo, sans-serif" font-weight="900" font-size="13" fill="#E34C20">z</text>
+      </svg>
+    </div>
+    <p class="lead" style="margin:14px 0 0">…não com a estimativa de saída dele láááá da garagem. Percebe a diferença? Temos semanas de histórico para entender o comportamento de cada rota e te ajudar a ter uma estimativa mais real.</p>
+    <div class="recursos">
+      <article class="rec escuro"><h3>O Google conta com o ônibus no horário</h3><p>Só pra você ter uma ideia: testamos 19 viagens pelo DF em 17 dias úteis. Quem saiu na hora que o Google manda chegou a tempo em só 14% das vezes. Seguindo o Calango, em 87%, saindo em geral uns 20 minutos antes.</p><div class="grande">14% → 87%</div></article>
+      <article class="rec laranja"><h3>Mas então é só sair 20 minutos antes do que o Google manda?</h3><p>Não! Saindo sempre 20 min antes do Google, você chega a tempo em só 57% das vezes, e nem 1 hora antes passa de 76%. Os 20 minutos do Calango são o caso típico: em umas rotas ele pede bem mais folga, em outras quase nenhuma, e às vezes o certo é trocar de rota.</p><div class="grande">+20 min = 57%</div></article>
+      <article class="rec amarelo"><h3>Chuva no trajeto</h3><p>Garoa quase não muda nada. Mas, num temporal, as viagens mais demoradas ficam uns 7% mais lentas. Se a previsão do tempo indicar chuva forte, o Calango já te manda sair um pouco antes.</p></article>
+      <article class="rec bege"><h3>Quer saber mais?</h3><p>Quer saber mais sobre o nosso projeto? <a class="link-contato" href="#contato">Entre em contato com a gente</a>. Por enquanto, saiba que combinamos o histórico da cidade com os modelos pré-treinados Chronos-2 e Timestral.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="bloco" id="contato">
+  <div class="wrap contato">
+    <div>
+      <div class="titulo-contato">
+        <div><span class="rotulo">Entre em contato</span>
+        <h2>Achou um erro ou tem uma ideia?</h2></div>
+        <svg class="calango-duvida" viewBox="0 0 200 150" aria-hidden="true">
+          <path d="M8 140 H192" stroke="#CDBBA4" stroke-width="5" stroke-dasharray="0 12" stroke-linecap="round"/>
+          <image href="icone.png" x="20" y="44" width="96" height="96"/>
+          <path d="M120 18 h60 a14 14 0 0 1 14 14 v34 a14 14 0 0 1 -14 14 h-34 l-18 16 l4 -16 h-12 a14 14 0 0 1 -14 -14 v-34 a14 14 0 0 1 14 -14 z" fill="#FFFFFF" stroke="#311E13" stroke-width="5" stroke-linejoin="round"/>
+          <text x="150" y="68" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="900" font-size="46" fill="#E34C20">?</text>
+        </svg>
+      </div>
+      <p class="lead" style="margin:14px 0 0">Conta pra gente! Uma linha que sumiu, um horário estranho ou uma sugestão: nosso calanguinho lê tudo.</p>
+    </div>
+    <div class="contato-cartao">
+      <span class="contato-rotulo">E-mail do suporte</span>
+      <a class="contato-email" href="mailto:calangonoponto@contato.br">calangonoponto@contato.br</a>
+      <div class="contato-botoes">
+        <a class="btn-principal" href="mailto:calangonoponto@contato.br?subject=Calango%20no%20Ponto">Escrever e-mail</a>
+        <button type="button" class="pilula" id="copiar-email">Copiar endereço</button>
+      </div>
+      <span class="contato-ok" id="copiado" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong>Calango no Ponto · projeto final de Redes Neurais (UnB)</strong>
+    <span>Rotas: Google. Histórico: GPS dos ônibus, dados abertos da Semob/DF. Chuva: Open-Meteo. Mapa e busca: © colaboradores do OpenStreetMap.</span>
+    <span>Projeto acadêmico, sem vínculo com a Semob ou o GDF. Nada do que você consulta fica guardado no servidor; seus trajetos salvos ficam só neste aparelho.</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function () {
+  "use strict";
+  const DF = { sul: -16.10, norte: -15.45, oeste: -48.35, leste: -47.30 };
+  const EXEMPLOS = [
+    { nome: "Gama → Esplanada, 8h", a: [-16.0157, -48.0612], b: [-15.7975, -47.8640], ta: "Gama", tb: "Esplanada dos Ministérios", hora: "08:00" },
+    { nome: "Ceilândia → UnB, 8h", a: [-15.8191, -48.1078], b: [-15.7634, -47.8697], ta: "Ceilândia Centro", tb: "UnB, ICC", hora: "08:00" },
+    { nome: "Planaltina → Rodoviária, 7h30", a: [-15.6200, -47.6520], b: [-15.7939, -47.8828], ta: "Planaltina", tb: "Rodoviária do Plano Piloto", hora: "07:30" },
+    { nome: "Esplanada → Gama, 18h30", a: [-15.7975, -47.8640], b: [-16.0157, -48.0612], ta: "Esplanada dos Ministérios", tb: "Gama", hora: "18:30" },
+  ];
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const guardar = { ler(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
+                    por(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } } };
+  const st = { a: null, b: null, alvo: "a", ultimo: null };
+
+  const mapa = L.map("mapa", { zoomControl: true, attributionControl: true }).setView([-15.83, -47.95], 10);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© OpenStreetMap" }).addTo(mapa);
+  const pino = (letra, cor) => L.divIcon({ className: "", iconSize: [30, 30], iconAnchor: [15, 30],
+    html: `<div class="pino" style="background:${cor}"><span>${letra}</span></div>` });
+  const marcas = { a: null, b: null };
+  function marcar(qual, latlng, texto) {
+    st[qual] = [latlng[0], latlng[1]];
+    if (marcas[qual]) marcas[qual].setLatLng(latlng); else marcas[qual] = L.marker(latlng, { icon: pino(qual.toUpperCase(), qual === "a" ? "#311E13" : "#C94016") }).addTo(mapa);
+    if (texto) $("txt-" + qual).value = texto;
+    if (st.a && st.b) mapa.fitBounds([st.a, st.b], { padding: [40, 40] });
+  }
+  function escolherAlvo(q) { st.alvo = q; $("alvo-a").setAttribute("aria-pressed", q === "a"); $("alvo-b").setAttribute("aria-pressed", q === "b"); }
+  $("alvo-a").onclick = () => escolherAlvo("a");
+  $("alvo-b").onclick = () => escolherAlvo("b");
+  mapa.on("click", (e) => {
+    const q = st.alvo, ll = [e.latlng.lat, e.latlng.lng];
+    marcar(q, ll, "Ponto marcado no mapa");
+    nomeDoLugar(ll).then((n) => { if (n) $("txt-" + q).value = n; });
+    if (q === "a") escolherAlvo("b");
+  });
+
+  async function buscar(texto) {
+    const u = new URL("https://nominatim.openstreetmap.org/search");
+    u.search = new URLSearchParams({ format: "jsonv2", q: texto + ", Distrito Federal", countrycodes: "br", limit: "5",
+      viewbox: `${DF.oeste},${DF.norte},${DF.leste},${DF.sul}`, bounded: "1", "accept-language": "pt-BR" });
+    const r = await fetch(u); if (!r.ok) return [];
+    return (await r.json()).map((x) => ({ nome: x.display_name.split(",").slice(0, 3).join(","), ll: [+x.lat, +x.lon] }));
+  }
+  async function nomeDoLugar(ll) {
+    try {
+      const u = new URL("https://nominatim.openstreetmap.org/reverse");
+      u.search = new URLSearchParams({ format: "jsonv2", lat: ll[0], lon: ll[1], zoom: "17", "accept-language": "pt-BR" });
+      const r = await fetch(u); if (!r.ok) return null;
+      const j = await r.json(); return (j.display_name || "").split(",").slice(0, 2).join(",");
+    } catch (e) { return null; }
+  }
+  ["a", "b"].forEach((q) => {
+    const inp = $("txt-" + q), lista = $("sug-" + q); let tempo;
+    inp.addEventListener("focus", () => escolherAlvo(q));
+    inp.addEventListener("input", () => {
+      clearTimeout(tempo);
+      if (inp.value.trim().length < 3) { lista.hidden = true; return; }
+      tempo = setTimeout(async () => {
+        let res = []; try { res = await buscar(inp.value.trim()); } catch (e) { }
+        lista.innerHTML = res.length ? res.map((x, i) => `<li><button type="button" data-i="${i}">${esc(x.nome)}</button></li>`).join("")
+                                     : `<li><button type="button" disabled>Nada encontrado no DF. Tente marcar no mapa.</button></li>`;
+        lista.hidden = false;
+        lista.querySelectorAll("button[data-i]").forEach((b) => b.onclick = () => {
+          const x = res[+b.dataset.i]; marcar(q, x.ll, x.nome); lista.hidden = true;
+          if (q === "a") escolherAlvo("b");
+        });
+      }, 450);
+    });
+    inp.addEventListener("keydown", (e) => { if (e.key === "Escape") lista.hidden = true; });
+  });
+  $("gps").onclick = () => {
+    if (!navigator.geolocation) return mostrarErro("Este navegador não informa a localização.");
+    navigator.geolocation.getCurrentPosition((p) => { marcar("a", [p.coords.latitude, p.coords.longitude], "Minha localização"); escolherAlvo("b"); },
+      () => mostrarErro("Não deu para pegar sua localização. Marque no mapa ou digite o endereço."), { enableHighAccuracy: true, timeout: 10000 });
+  };
+
+  const DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+  (function () {
+    const sel = $("dia"), hoje = new Date();
+    for (let i = 0; i < 7; i++) {
+      const d = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + i);
+      const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      const rot = i === 0 ? "Hoje" : i === 1 ? "Amanhã" : `${DIAS[d.getDay()]}, ${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")}`;
+      sel.insertAdjacentHTML("beforeend", `<option value="${iso}">${rot}</option>`);
+    }
+  })();
+
+
+  const btnCopiar = document.getElementById("copiar-email");
+  if (btnCopiar) btnCopiar.addEventListener("click", async () => {
+    const aviso = document.getElementById("copiado");
+    try { await navigator.clipboard.writeText("calangonoponto@contato.br"); aviso.textContent = "Endereço copiado!"; }
+    catch (e) { aviso.textContent = "Não deu para copiar: o endereço é calangonoponto@contato.br"; }
+    setTimeout(() => { aviso.textContent = ""; }, 4000);
+  });
+  function desenharFavoritos() {
+    const fav = guardar.ler("calango_favoritos", []);
+    $("favoritos").innerHTML = fav.length ? fav.map((f, i) => `<button type="button" class="pilula suave" data-i="${i}">${esc(f.nome)}</button>`).join("")
+      : `<span class="nota">Depois de calcular, salve o trajeto para repetir com um toque.</span>`;
+    $("favoritos").querySelectorAll("button").forEach((b) => b.onclick = () => usar(fav[+b.dataset.i]));
+  }
+  function usar(f) { marcar("a", f.a, f.ta); marcar("b", f.b, f.tb); $("hora").value = f.hora; calcular(); }
+  $("exemplos").innerHTML = EXEMPLOS.map((f, i) => `<button type="button" class="pilula suave" data-i="${i}">${esc(f.nome)}</button>`).join("");
+  $("exemplos").querySelectorAll("button").forEach((b) => b.onclick = () => usar(EXEMPLOS[+b.dataset.i]));
+  desenharFavoritos();
+
+  function mostrarErro(t) { $("msg").innerHTML = t ? `<div class="erro">${esc(t)}</div>` : ""; }
+  $("form").addEventListener("submit", (e) => { e.preventDefault(); calcular(); });
+  async function calcular() {
+    mostrarErro("");
+    if (!st.a || !st.b) return mostrarErro("Marque a origem (A) e o destino (B): digite o endereço ou toque no mapa.");
+    const corpo = { origem: st.a, destino: st.b, chegar: $("hora").value || "08:00", data: $("dia").value };
+    const res = $("resultado");
+    res.innerHTML = `<div class="carregando" role="status" aria-live="polite">
+      <div class="estrada-c" aria-hidden="true"><svg class="onibus-c" viewBox="-36 -32 72 36"><rect x="-34" y="-30" width="68" height="26" rx="7" fill="#C94016"/><rect x="-29" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="-15" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="-1" y="-26" width="11" height="10" rx="2" fill="#F9F5EC"/><rect x="13" y="-26" width="9" height="18" rx="2" fill="#F9F5EC"/><rect x="25" y="-26" width="6" height="10" rx="2" fill="#F9F5EC"/><circle cx="-19" cy="-4" r="6" fill="#311E13"/><circle cx="-19" cy="-4" r="2.4" fill="#F9F5EC"/><circle cx="19" cy="-4" r="6" fill="#311E13"/><circle cx="19" cy="-4" r="2.4" fill="#F9F5EC"/></svg></div>
+      <div class="barra" role="progressbar" aria-label="Calculando sua viagem" aria-valuemin="0" aria-valuemax="100"><i id="barra-c"></i></div>
+      <p class="etapa" id="etapa-c">Buscando as rotas no Google…</p>
+      <p class="sub">Leva uns 10 a 20 segundos. Pode deixar a tela aberta que a gente avisa.</p></div>`;
+    const ETAPAS = [[0, "Buscando as rotas no Google…"], [2500, "Revivendo cada rota em semanas de GPS dos ônibus…"],
+      [7000, "Conferindo a espera no ponto e as baldeações…"], [12000, "Calculando o último horário bom para sair…"],
+      [20000, "Quase lá! Rotas longas demoram um pouquinho mais."]];
+    const t0 = Date.now();
+    const passo = () => {
+      const t = Date.now() - t0, b = $("barra-c"), e = $("etapa-c");
+      if (!b) return;
+      const pct = Math.round(95 * (1 - Math.exp(-t / 9000)));
+      b.style.width = Math.max(3, pct) + "%"; b.parentElement.setAttribute("aria-valuenow", pct);
+      const msg = ETAPAS.filter(([ms]) => t >= ms).pop()[1];
+      if (e.textContent !== msg) e.textContent = msg;
+    };
+    passo(); clearInterval(st.relogio); st.relogio = setInterval(passo, 400);
+    res.scrollIntoView({ behavior: "smooth", block: "start" });
+    $("calcular").disabled = true;
+    try {
+      const r = await fetch("api/planejar", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) });
+      const j = await r.json();
+      if (!r.ok) throw new Error(j.detail || "Algo deu errado.");
+      st.ultimo = { corpo, nomes: [$("txt-a").value, $("txt-b").value] };
+      clearInterval(st.relogio);
+      if ($("barra-c")) { $("barra-c").style.width = "100%"; $("etapa-c").textContent = "Pronto!"; await new Promise((ok) => setTimeout(ok, 350)); }
+      mostrar(j);
+    } catch (err) {
+      res.innerHTML = "";
+      mostrarErro(err.message || "Sem conexão. Tente de novo.");
+      $("form").scrollIntoView({ behavior: "smooth" });
+    } finally { clearInterval(st.relogio); $("calcular").disabled = false; }
+  }
+
+  function chipsLinhas(r) {
+    return (r.passos || []).filter((p) => p.tipo !== "andar").map((p) => {
+      const cls = p.tipo === "metro" ? "metro" : (r.sem_historico || []).includes(p.linha) ? "supos" : "";
+      return `<span class="chip-linha ${cls}">${p.tipo === "metro" ? "Metrô " : ""}${esc(p.linha)}</span>`;
+    }).join(" ");
+  }
+  function minutos(hm) { const [h, m] = hm.split(":").map(Number); return h * 60 + m; }
+  function curva(r, alvo) {
+    if (!r.curva || !r.curva.length) return "";
+    const W = 300, H = 70, xs = r.curva.map((c) => minutos(c[0])), x0 = xs[0], x1 = xs[xs.length - 1];
+    const X = (m) => 8 + (W - 16) * (m - x0) / Math.max(x1 - x0, 1), Y = (p) => 6 + (H - 22) * (1 - p);
+    const pts = r.curva.map((c) => `${X(minutos(c[0])).toFixed(1)},${Y(c[1]).toFixed(1)}`).join(" ");
+    let extra = "";
+    if (r.nos) extra += `<circle cx="${X(minutos(r.nos.sair))}" cy="${Y(r.nos.chance)}" r="5" fill="#C94016"></circle>`;
+    return `<svg class="mini-curva" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chance de chegar a tempo conforme o horário de saída">
+      <line x1="8" x2="${W - 8}" y1="${Y(0.9)}" y2="${Y(0.9)}" stroke="#E2D7C8" stroke-dasharray="4 4"></line>
+      <polyline points="${pts}" fill="none" stroke="#2E7D4A" stroke-width="2.5" stroke-linejoin="round"></polyline>${extra}
+      <text x="8" y="${H - 2}" font-size="11" fill="#5E4D43" font-family="DM Mono, monospace">${esc(r.curva[0][0])}</text>
+      <text x="${W - 8}" y="${H - 2}" font-size="11" fill="#5E4D43" text-anchor="end" font-family="DM Mono, monospace">${esc(r.curva[r.curva.length - 1][0])}</text>
+      <text x="${W - 8}" y="${Y(0.9) - 4}" font-size="11" fill="#5E4D43" text-anchor="end" font-family="DM Mono, monospace">90%</text></svg>
+      <span class="nota">Chance de chegar até ${esc(alvo)} conforme a hora de sair. O ponto laranja é o horário recomendado.</span>`;
+  }
+  function linhaDoTempo(r) {
+    const li = [], ps = r.passos || [];
+    let t = r.nos.sair, primeiro = true;
+    for (let i = 0; i < ps.length; i++) {
+      const p = ps[i];
+      if (p.tipo === "andar") {
+        const proximo = ps.slice(i + 1).find((x) => x.tipo !== "andar");
+        if (primeiro) li.push(`<li><span class="t">${esc(t)}</span><span class="ponto"></span><div><b>Saia da origem</b><small>caminhe ${p.min} min${proximo && proximo.de ? " até " + esc(proximo.de) : ""}</small></div></li>`);
+        else if (!proximo) li.push(`<li><span class="t"></span><span class="ponto"></span><div><b>Caminhe ${p.min} min</b><small>até o destino</small></div></li>`);
+        else li.push(`<li><span class="t"></span><span class="ponto"></span><div><b>Baldeação: caminhe ${p.min} min</b><small>${proximo.de ? "até " + esc(proximo.de) : ""}</small></div></li>`);
+        primeiro = false; continue;
+      }
+      if (primeiro) { li.push(`<li><span class="t">${esc(t)}</span><span class="ponto"></span><div><b>Saia da origem</b></div></li>`); primeiro = false; }
+      const nome = p.tipo === "metro" ? `Metrô ${esc(p.linha)}` : `Ônibus ${esc(p.linha)}`;
+      const espera = p.suposicao ? `espera suposta de ${p.espera_min} min (sem histórico)` : `espera típica ${p.espera_min} min, até ${p.espera_p90_min} min em 1 de cada 10 dias`;
+      li.push(`<li><span class="t">${esc(p.embarque || "")}</span><span class="ponto cheio"></span><div><b>${nome}${p.de ? " em " + esc(p.de) : ""}</b><small>${espera}</small></div></li>`);
+      li.push(`<li><span class="t">${esc(p.desembarque || "")}</span><span class="ponto"></span><div><b>Desça${p.para ? " em " + esc(p.para) : ""}</b><small>cerca de ${p.bordo_min} min a bordo</small></div></li>`);
+    }
+    li.push(`<li><span class="t">${esc(r.nos.chegada_tipica)}</span><span class="ponto fim"></span><div><b>Chegada</b><small>em 9 de 10 dias até ${esc(r.nos.chegada_9_em_10)}</small></div></li>`);
+    return `<ol class="linha-do-tempo">${li.join("")}</ol>`;
+  }
+  function cartao(r, j, idx) {
+    const nDias = Number(r.dias) || 0, nOk = Math.round(r.nos.chance * nDias);
+    const supostas = (r.sem_historico || []).concat(r.suposicao_metro ? ["metrô"] : []);
+    const historico = supostas.length
+      ? `Estimativa parcial: a linha ${esc(supostas.join(", "))} ainda não tem histórico suficiente no GPS, então usamos o horário do Google e um intervalo suposto entre ônibus. Saindo às <b>${esc(r.nos.sair)}</b>, a chance mostrada pode ser otimista.`
+      : nDias
+      ? `Pelo histórico das últimas semanas, quem saiu às <b>${esc(r.nos.sair)}</b> chegou a tempo em <b>${nOk} de ${nDias} ${({"útil": "dias úteis", "sábado": "sábados", "domingo/feriado": "domingos e feriados"})[j.tipo_dia] || "dias parecidos"}</b>.`
+      : `Pelo histórico das últimas semanas, saindo às <b>${esc(r.nos.sair)}</b> você chega a tempo.`;
+    const durMin = r.nos.chegada_tipica ? minutos(r.nos.chegada_tipica) - minutos(r.nos.sair) : null;
+    const viagem = durMin > 0 ? ` · viagem de ~${durMin >= 60 ? Math.floor(durMin / 60) + "h" + String(durMin % 60).padStart(2, "0") : durMin + " min"}` : "";
+    const notas = [];
+    if (r.rede && r.rede.ajuste_pct != null) {
+      const a = Number(r.rede.ajuste_pct);
+      notas.push(a === 0 ? "Rede neural (Chronos-2 ajustado aos dados do DF): tempo a bordo previsto igual ao normal neste horário."
+        : `Rede neural (Chronos-2 ajustado aos dados do DF): tempo a bordo previsto ${Math.abs(a)}% ${a > 0 ? "acima" : "abaixo"} do normal neste horário.`);
+    }
+    return `<article class="rota">
+      <div class="topo-rota">
+        <span class="pequeno">Saia da origem às</span>
+        <span class="hora">${esc(r.nos.sair)}</span>
+        <div class="barra" aria-hidden="true"><div style="width:${Math.round(r.nos.chance * 100)}%"></div></div>
+        <span class="pequeno">${Math.round(r.nos.chance * 100)}% de chance de chegar até ${esc(j.chegar)}${viagem}</span>
+      </div>
+      <div class="corpo">
+        <div class="chips">${chipsLinhas(r)}</div>
+        ${idx === 0 ? linhaDoTempo(r) : `<details class="passo-a-passo"><summary>Ver o passo a passo</summary>${linhaDoTempo(r)}</details>`}
+        <div class="comparar">${historico}</div>
+        ${curva(r, j.chegar)}
+        ${notas.map((n) => `<p class="nota" style="margin:0">${n}</p>`).join("")}
+      </div></article>`;
+  }
+  function mostrar(j) {
+    const res = $("resultado");
+    if (!j.rotas || !j.rotas.length) { res.innerHTML = `<div class="erro">${esc(j.aviso || "Nenhuma rota encontrada.")}</div>`; return; }
+    const boas = j.rotas.filter((r) => r.recomendada), ruins = j.rotas.filter((r) => !r.recomendada);
+    const [a, m, d] = j.dia.split("-");
+    let chuva = "";
+    if (j.chuva && j.chuva.mm_max >= 5) chuva = `<div class="aviso-chuva"><strong>Chuva forte prevista</strong><span>até ${j.chuva.mm_max.toFixed(1)} mm na hora. O cálculo já conta cerca de 7% a mais de tempo dentro do ônibus.</span></div>`;
+    else if (j.chuva && j.chuva.mm_max >= 0.5) chuva = `<div class="aviso-chuva"><strong>Chuva fraca prevista</strong><span>Pelo histórico, chuva fraca quase não muda o tempo do ônibus.</span></div>`;
+    res.innerHTML = `
+      <div class="cabecalho-res"><span class="rotulo">${esc(d)}/${esc(m)} · ${esc(j.tipo_dia)} · chegar até ${esc(j.chegar)}</span>
+        <h2>${boas.length ? "Sua hora de sair" : "Nenhuma rota chega a tempo em 9 de 10 dias"}</h2></div>
+      ${chuva}
+      <div class="rotas">${boas.map((r, i) => cartao(r, j, i)).join("")}</div>
+      ${ruins.length ? `<details class="outras" ${boas.length ? "" : "open"}><summary>Outras rotas, que não recomendamos (${ruins.length})</summary>
+        ${ruins.map((r) => `<div class="rota-ruim"><div class="chips">${chipsLinhas(r)}</div>
+          <span>${esc(r.aviso || "")}</span>
+          <span class="nota">${r.melhor_chance != null ? `Melhor chance: ${Math.round(r.melhor_chance * 100)}% saindo às ${esc(r.melhor_sair)}.` : ""}</span></div>`).join("")}
+      </details>` : ""}
+      <div class="acoes-res">
+        <button type="button" class="pilula" id="salvar">Salvar este trajeto</button>
+        <a class="pilula suave" href="#form" style="text-decoration:none;color:inherit">Mudar a busca</a>
+      </div>
+      <p class="nota">${esc(j.fonte_rotas)} · Histórico: GPS dos ônibus (Semob/DF)${j.rede ? " · Tempo a bordo: previsão do Chronos-2 ajustado" : ""}.</p>`;
+    $("salvar").onclick = () => {
+      const u = st.ultimo; if (!u) return;
+      const nome = `${(u.nomes[0] || "Origem").split(",")[0]} → ${(u.nomes[1] || "Destino").split(",")[0]}, ${u.corpo.chegar}`;
+      const fav = guardar.ler("calango_favoritos", []).filter((f) => f.nome !== nome);
+      fav.unshift({ nome, a: u.corpo.origem, b: u.corpo.destino, ta: u.nomes[0], tb: u.nomes[1], hora: u.corpo.chegar });
+      guardar.por("calango_favoritos", fav.slice(0, 8)); desenharFavoritos();
+      $("salvar").textContent = "Salvo neste aparelho";
+    };
+  }
+
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { });
+})();
+</script>
+</body>
+</html>
