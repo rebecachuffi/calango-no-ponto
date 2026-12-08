@@ -1,6 +1,0 @@
-modelo,WQL,freq_WQL,cobertura_10_90,abaixo_q90,dias,dias_vencidos
-ensemble (histórico + ajustado),0.0979,0.3707,0.7098,0.8661,17.0,45
-ensemble (histórico + sem ajuste),0.098,0.3752,0.6911,0.8599,17.0,16
-Chronos-2 ajustado,0.1,0.394,0.7477,0.8807,17.0,0
-Chronos-2 sem ajuste,0.1015,0.4049,0.7118,0.8678,17.0,4
-histórico,0.1049,0.3493,0.6272,0.823,17.0,0
